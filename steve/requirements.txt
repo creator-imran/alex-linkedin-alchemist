@@ -1,0 +1,31 @@
+# Steve — Python Dependencies
+# python3.11
+# Install: pip3.11 install -r requirements.txt
+
+# Core AI
+google-genai>=1.10.0
+
+# Data Collection
+praw>=7.7.1
+feedparser>=6.0.11
+pygooglenews>=0.1.2
+httpx>=0.27.0
+beautifulsoup4>=4.12.3
+scrapling>=0.2.9
+
+# Memory + Deduplication
+supabase>=2.4.0
+pgvector>=0.2.5
+
+# Delivery
+slack-sdk>=3.27.0
+
+# Google APIs
+google-api-python-client>=2.120.0
+google-auth-httplib2>=0.2.0
+google-auth-oauthlib>=1.2.0
+
+# Utilities
+python-dotenv>=1.0.1
+tenacity>=8.2.3
+schedule>=1.2.1
