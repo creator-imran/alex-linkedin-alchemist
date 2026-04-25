@@ -1,4 +1,10 @@
+.env
+*.env
+__pycache__/
+*.pyc
+.DS_Store
 workspace/
 logs/
-*.pyc
-__pycache__/
+state/checkpoint.json
+state/circuitstates.json
+*.log
