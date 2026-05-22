@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Session Audit Report — {{EXEC_NAME}}</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0a0a0a; color: #e0e0e0; line-height: 1.8; }
+  .cover { background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 60%, #0a0a0a 100%); padding: 100px 40px; text-align: center; border-bottom: 1px solid #1a1a1a; }
+  .cover-tag { font-family: 'Courier New', monospace; font-size: 11px; letter-spacing: 4px; color: #555; text-transform: uppercase; margin-bottom: 24px; }
+  .cover h1 { font-size: 46px; font-weight: 300; color: #fff; margin-bottom: 14px; }
+  .cover h2 { font-size: 20px; font-weight: 300; color: #777; margin-bottom: 40px; }
+  .cover-divider { width: 40px; height: 1px; background: #333; margin: 30px auto; }
+  .cover-meta-grid { display: inline-grid; grid-template-columns: auto auto; gap: 8px 32px; text-align: left; margin-top: 10px; }
+  .meta-label { font-family: 'Courier New', monospace; font-size: 11px; color: #444; letter-spacing: 2px; text-transform: uppercase; }
+  .meta-value { font-family: 'Courier New', monospace; font-size: 11px; color: #777; }
+  .container { max-width: 900px; margin: 0 auto; padding: 80px 40px; }
+  .score-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-bottom: 80px; background: #111; border: 1px solid #1a1a1a; border-radius: 6px; overflow: hidden; }
+  .score-panel { padding: 48px 40px; text-align: center; }
+  .score-panel.before { background: #0c0c0c; }
+  .score-panel.after { background: #0f0f0f; }
+  .score-period { font-family: 'Courier New', monospace; font-size: 10px; letter-spacing: 3px; color: #444; text-transform: uppercase; margin-bottom: 16px; }
+  .score-big { font-size: 80px; font-weight: 200; line-height: 1; margin-bottom: 10px; }
+  .score-big.before-num { color: #442222; }
+  .score-big.after-num { color: #888; }
+  .score-label { font-size: 13px; color: #555; }
+  .score-arrow { display: flex; align-items: center; justify-content: center; background: #0a0a0a; padding: 20px; }
+  .score-arrow span { font-size: 28px; color: #333; }
+  .section { margin-bottom: 64px; }
+  .section-label { font-family: 'Courier New', monospace; font-size: 10px; letter-spacing: 4px; color: #444; text-transform: uppercase; margin-bottom: 14px; }
+  .section h2 { font-size: 28px; font-weight: 300; color: #fff; margin-bottom: 28px; border-bottom: 1px solid #1a1a1a; padding-bottom: 16px; }
+  .audit-table { width: 100%; border-collapse: collapse; margin-bottom: 32px; }
+  .audit-table th { font-family: 'Courier New', monospace; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: #444; text-align: left; padding: 10px 16px; border-bottom: 1px solid #1a1a1a; }
+  .audit-table td { padding: 16px; border-bottom: 1px solid #111; font-size: 14px; vertical-align: top; }
+  .audit-table tr:last-child td { border-bottom: none; }
+  .audit-table td:first-child { color: #aaa; font-weight: 500; width: 160px; }
+  .audit-table td:nth-child(2) { color: #664444; font-family: 'Courier New', monospace; font-size: 13px; width: 80px; }
+  .audit-table td:nth-child(3) { color: #668866; font-family: 'Courier New', monospace; font-size: 13px; width: 80px; }
+  .audit-table td:last-child { color: #777; font-size: 13px; }
+  .audit-table tr.total-row td { border-top: 1px solid #222; padding-top: 20px; font-weight: 500; }
+  .audit-table tr.total-row td:first-child { color: #fff; }
+  .decision-block { background: #0c0c0c; border: 1px solid #1a1a1a; border-radius: 4px; padding: 28px; margin-bottom: 16px; }
+  .decision-block h4 { font-size: 12px; font-family: 'Courier New', monospace; letter-spacing: 2px; text-transform: uppercase; color: #555; margin-bottom: 10px; }
+  .decision-block p { font-size: 15px; color: #ccc; line-height: 1.7; }
+  .decision-block .copy-text { font-family: 'Courier New', monospace; font-size: 13px; color: #888; background: #0a0a0a; border: 1px solid #1a1a1a; padding: 14px 16px; border-radius: 3px; margin-top: 12px; line-height: 1.6; }
+  .entity-grid { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .entity-tag { font-family: 'Courier New', monospace; font-size: 12px; color: #888; background: #0f0f0f; border: 1px solid #1e1e1e; padding: 5px 12px; border-radius: 2px; }
+  .hip-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .hip-card { background: #0c0c0c; border: 1px solid #1a1a1a; border-radius: 4px; padding: 22px; }
+  .hip-card h4 { font-size: 11px; font-family: 'Courier New', monospace; letter-spacing: 2px; text-transform: uppercase; color: #444; margin-bottom: 10px; }
+  .hip-card p { font-size: 14px; color: #bbb; line-height: 1.6; }
+  .finding-row { display: flex; gap: 20px; padding: 20px 0; border-bottom: 1px solid #111; align-items: flex-start; }
+  .finding-row:last-child { border-bottom: none; }
+  .finding-icon { font-size: 18px; flex-shrink: 0; margin-top: 2px; }
+  .finding-body h4 { font-size: 15px; color: #ddd; margin-bottom: 6px; font-weight: 400; }
+  .finding-body p { font-size: 13px; color: #777; line-height: 1.6; }
+  .action-item { display: flex; gap: 16px; padding: 16px 0; border-bottom: 1px solid #111; align-items: flex-start; }
+  .action-item:last-child { border-bottom: none; }
+  .action-num { font-family: 'Courier New', monospace; font-size: 20px; color: #222; flex-shrink: 0; line-height: 1.2; }
+  .action-body h4 { font-size: 15px; color: #ddd; margin-bottom: 4px; font-weight: 400; }
+  .action-body p { font-size: 13px; color: #666; line-height: 1.6; }
+  .priority-badge { display: inline-block; font-size: 10px; font-family: 'Courier New', monospace; letter-spacing: 1px; text-transform: uppercase; padding: 2px 8px; border-radius: 2px; margin-top: 6px; }
+  .p1 { background: #1a0f0f; color: #886655; border: 1px solid #2a1a1a; }
+  .p2 { background: #0f0f1a; color: #556688; border: 1px solid #1a1a2a; }
+  .p3 { background: #0f1a0f; color: #558866; border: 1px solid #1a2a1a; }
+  .footer { text-align: center; padding: 60px 40px; border-top: 1px solid #111; margin-top: 40px; }
+  .footer p { font-size: 11px; color: #333; font-family: 'Courier New', monospace; letter-spacing: 2px; }
+  @media (max-width: 640px) { .score-hero { grid-template-columns: 1fr; } .hip-grid { grid-template-columns: 1fr; } .cover h1 { font-size: 30px; } .score-big { font-size: 56px; } }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="cover-tag">The LinkedIn Alchemist — Session Complete</div>
+  <h1>Session Audit Report</h1>
+  <h2>A complete record of everything accomplished in this session</h2>
+  <div class="cover-divider"></div>
+  <div class="cover-meta-grid">
+    <span class="meta-label">Subject</span><span class="meta-value">{{EXEC_NAME}}</span>
+    <span class="meta-label">Role</span><span class="meta-value">{{EXEC_ROLE}}</span>
+    <span class="meta-label">Date</span><span class="meta-value">{{DATE}}</span>
+    <span class="meta-label">Session</span><span class="meta-value">Phase 0 to Phase 5 Complete</span>
+    <span class="meta-label">System</span><span class="meta-value">The LinkedIn Alchemist</span>
+    <span class="meta-label">Profile URL</span><span class="meta-value">{{LINKEDIN_URL}}</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="score-hero">
+    <div class="score-panel before">
+      <div class="score-period">Profile Score — Before</div>
+      <div class="score-big before-num">{{SCORE_BEFORE}}</div>
+      <div class="score-label">out of 10 | Pre-session</div>
+    </div>
+    <div class="score-arrow"><span>→</span></div>
+    <div class="score-panel after">
+      <div class="score-period">Profile Score — After</div>
+      <div class="score-big after-num">{{SCORE_AFTER}}</div>
+      <div class="score-label">out of 10 | Post-session</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">01 — Score Breakdown</div>
+    <h2>Section-by-Section Transformation</h2>
+    <table class="audit-table">
+      <tr><th>Section</th><th>Before</th><th>After</th><th>What Changed</th></tr>
+      <tr><td>Headline</td><td>{{HL_BEFORE}}</td><td>{{HL_AFTER}}</td><td>{{HL_CHANGE}}</td></tr>
+      <tr><td>About</td><td>{{AB_BEFORE}}</td><td>{{AB_AFTER}}</td><td>{{AB_CHANGE}}</td></tr>
+      <tr><td>Skills</td><td>{{SK_BEFORE}}</td><td>{{SK_AFTER}}</td><td>{{SK_CHANGE}}</td></tr>
+      <tr><td>Experience</td><td>{{EX_BEFORE}}</td><td>{{EX_AFTER}}</td><td>{{EX_CHANGE}}</td></tr>
+      <tr><td>Featured</td><td>{{FE_BEFORE}}</td><td>{{FE_AFTER}}</td><td>{{FE_CHANGE}}</td></tr>
+      <tr><td>Banner</td><td>{{BA_BEFORE}}</td><td>{{BA_AFTER}}</td><td>{{BA_CHANGE}}</td></tr>
+      <tr class="total-row"><td>Overall</td><td>{{SCORE_BEFORE}}/10</td><td>{{SCORE_AFTER}}/10</td><td>{{OVERALL_CHANGE}}</td></tr>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-label">02 — Engine 1 Output</div>
+    <h2>Human Identity Profile — Locked</h2>
+    <div class="hip-grid">
+      <div class="hip-card"><h4>Origin Story</h4><p>{{HIP_DIM1}}</p></div>
+      <div class="hip-card"><h4>Unfair Advantage</h4><p>{{HIP_DIM2}}</p></div>
+      <div class="hip-card"><h4>Belief System</h4><p>{{HIP_DIM3}}</p></div>
+      <div class="hip-card"><h4>Primary Audience</h4><p>{{HIP_DIM4}}</p></div>
+      <div class="hip-card"><h4>Transformation Offered</h4><p>{{HIP_DIM5}}</p></div>
+      <div class="hip-card"><h4>Professional Category</h4><p>{{HIP_CATEGORY}}</p></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">03 — Phase 2 Locked Decisions</div>
+    <h2>Positioning Architecture</h2>
+    <div class="decision-block">
+      <h4>Positioning Sentence</h4>
+      <div class="copy-text">{{POSITIONING_SENTENCE}}</div>
+    </div>
+    <div class="decision-block">
+      <h4>Named Entity Stack — Primary</h4>
+      <div class="entity-grid" id="entity-grid">{{ENTITY_TAGS}}</div>
+    </div>
+    <div class="decision-block">
+      <h4>Tone Decision</h4>
+      <p>{{TONE_DECISION}}</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">04 — Critical Findings</div>
+    <h2>Issues Identified and Resolved</h2>
+    {{CRITICAL_FINDINGS_HTML}}
+  </div>
+
+  <div class="section">
+    <div class="section-label">05 — Open Actions</div>
+    <h2>What Remains Before Profile Goes Live</h2>
+    {{OPEN_ACTIONS_HTML}}
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>The LinkedIn Alchemist &nbsp;|&nbsp; Session Audit Report &nbsp;|&nbsp; {{EXEC_NAME}} &nbsp;|&nbsp; {{DATE}}</p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LinkedIn Alchemist — Implementation Checklist</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0a0a0a; color: #e0e0e0; line-height: 1.7; }
+  .cover { background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 60%, #0a0a0a 100%); padding: 80px 40px; text-align: center; border-bottom: 1px solid #1e1e1e; }
+  .cover-tag { font-family: 'Courier New', monospace; font-size: 11px; letter-spacing: 4px; color: #555; text-transform: uppercase; margin-bottom: 24px; }
+  .cover h1 { font-size: 42px; font-weight: 300; color: #fff; margin-bottom: 12px; }
+  .cover p { font-size: 16px; color: #777; max-width: 560px; margin: 0 auto 30px; }
+  .progress-wrap { max-width: 560px; margin: 0 auto; }
+  .progress-label { display: flex; justify-content: space-between; font-size: 12px; color: #555; font-family: 'Courier New', monospace; margin-bottom: 8px; }
+  .progress-bg { height: 4px; background: #1a1a1a; border-radius: 2px; }
+  .progress-fill { height: 4px; background: linear-gradient(90deg, #444, #888); border-radius: 2px; width: 0%; transition: width 0.4s ease; }
+  .container { max-width: 860px; margin: 0 auto; padding: 60px 40px; }
+  .phase-block { margin-bottom: 60px; }
+  .phase-header { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 28px; padding-bottom: 16px; border-bottom: 1px solid #1a1a1a; }
+  .phase-tag { font-family: 'Courier New', monospace; font-size: 10px; letter-spacing: 3px; color: #555; text-transform: uppercase; background: #111; border: 1px solid #222; padding: 4px 10px; border-radius: 2px; white-space: nowrap; }
+  .phase-title { font-size: 22px; font-weight: 400; color: #fff; }
+  .phase-desc { font-size: 14px; color: #666; margin-top: 4px; }
+  .step-group { margin-bottom: 32px; }
+  .step-group-title { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #444; font-family: 'Courier New', monospace; margin-bottom: 14px; padding-left: 48px; }
+  .checklist-item { display: flex; align-items: flex-start; gap: 16px; padding: 14px 16px; border-radius: 4px; margin-bottom: 6px; cursor: pointer; transition: background 0.15s; border: 1px solid transparent; }
+  .checklist-item:hover { background: #0f0f0f; border-color: #1e1e1e; }
+  .checklist-item.done { opacity: 0.5; }
+  .checklist-item.done .item-title { text-decoration: line-through; color: #555; }
+  .checkbox { width: 20px; height: 20px; border: 1px solid #333; border-radius: 3px; flex-shrink: 0; margin-top: 2px; display: flex; align-items: center; justify-content: center; transition: all 0.15s; background: #0a0a0a; }
+  .checklist-item.done .checkbox { background: #222; border-color: #444; }
+  .checkmark { display: none; color: #888; font-size: 12px; }
+  .checklist-item.done .checkmark { display: block; }
+  .item-body { flex: 1; }
+  .item-title { font-size: 15px; color: #ddd; font-weight: 400; margin-bottom: 4px; }
+  .item-detail { font-size: 13px; color: #666; line-height: 1.6; }
+  .item-tag { display: inline-block; font-size: 10px; font-family: 'Courier New', monospace; letter-spacing: 1px; text-transform: uppercase; padding: 2px 8px; border-radius: 2px; margin-right: 6px; margin-top: 6px; }
+  .tag-urgent { background: #1a0f0f; color: #886655; border: 1px solid #2a1a1a; }
+  .tag-pending { background: #0f0f1a; color: #556688; border: 1px solid #1a1a2a; }
+  .tag-ongoing { background: #0f1a0f; color: #558866; border: 1px solid #1a2a1a; }
+  .tag-done { background: #111; color: #555; border: 1px solid #222; }
+  .copy-block { background: #0f0f0f; border: 1px solid #1e1e1e; border-radius: 4px; padding: 16px 20px; margin-top: 10px; font-family: 'Courier New', monospace; font-size: 13px; color: #888; line-height: 1.6; }
+  .copy-hint { font-size: 10px; color: #444; font-family: 'Courier New', monospace; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px; }
+  .stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 60px; }
+  .stat-card { background: #0f0f0f; border: 1px solid #1a1a1a; border-radius: 4px; padding: 20px; text-align: center; }
+  .stat-num { font-size: 32px; font-weight: 300; color: #fff; font-family: 'Courier New', monospace; }
+  .stat-label { font-size: 11px; color: #555; text-transform: uppercase; letter-spacing: 2px; margin-top: 6px; font-family: 'Courier New', monospace; }
+  .footer { text-align: center; padding: 60px 40px; border-top: 1px solid #111; }
+  .footer p { font-size: 11px; color: #333; font-family: 'Courier New', monospace; letter-spacing: 2px; }
+  @media (max-width: 600px) { .stats-row { grid-template-columns: 1fr; } .cover h1 { font-size: 28px; } }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="cover-tag">The LinkedIn Alchemist — {{EXEC_NAME}}</div>
+  <h1>Implementation Checklist</h1>
+  <p>Every action from Phase 0 to Phase 5. Check items as you complete them. The profile goes live only when all Day 1–7 items are checked.</p>
+  <div class="progress-wrap">
+    <div class="progress-label"><span>Overall Progress</span><span id="progress-text">0 / 0 completed</span></div>
+    <div class="progress-bg"><div class="progress-fill" id="progress-fill"></div></div>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="stats-row">
+    <div class="stat-card"><div class="stat-num" id="total-count">0</div><div class="stat-label">Total Actions</div></div>
+    <div class="stat-card"><div class="stat-num" id="done-count">0</div><div class="stat-label">Completed</div></div>
+    <div class="stat-card"><div class="stat-num" id="remain-count">0</div><div class="stat-label">Remaining</div></div>
+  </div>
+
+  <!-- PHASE 0 -->
+  <div class="phase-block">
+    <div class="phase-header">
+      <div>
+        <div class="phase-tag">Phase 0 — Complete</div>
+        <div class="phase-title">Psychology + Asset Collection</div>
+        <div class="phase-desc">The Psychologist Engine ran. Human Identity Profile locked. Assets collected.</div>
+      </div>
+    </div>
+    <div class="step-group">
+      <div class="step-group-title">Completed in Session</div>
+      <div class="checklist-item done" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Origin Story identified</div><div class="item-detail">{{DIM1_SUMMARY}}</div><span class="item-tag tag-done">Done</span></div></div>
+      <div class="checklist-item done" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Unfair Advantage mapped</div><div class="item-detail">{{DIM2_SUMMARY}}</div><span class="item-tag tag-done">Done</span></div></div>
+      <div class="checklist-item done" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Belief System locked</div><div class="item-detail">{{DIM3_SUMMARY}}</div><span class="item-tag tag-done">Done</span></div></div>
+      <div class="checklist-item done" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Primary audience locked</div><div class="item-detail">{{DIM4_SUMMARY}}</div><span class="item-tag tag-done">Done</span></div></div>
+      <div class="checklist-item done" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Transformation offered locked</div><div class="item-detail">{{DIM5_SUMMARY}}</div><span class="item-tag tag-done">Done</span></div></div>
+    </div>
+  </div>
+
+  <!-- PHASE 1 -->
+  <div class="phase-block">
+    <div class="phase-header">
+      <div>
+        <div class="phase-tag">Phase 1 — Complete</div>
+        <div class="phase-title">360Brew Audit</div>
+        <div class="phase-desc">All profile sections diagnosed. Critical issues identified.</div>
+      </div>
+    </div>
+    <div class="step-group">
+      <div class="step-group-title">Audit Findings</div>
+      <div class="checklist-item done" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Headline audited — {{HEADLINE_SCORE}}</div><div class="item-detail">{{HEADLINE_FINDING_SUMMARY}}</div><span class="item-tag tag-done">Done</span></div></div>
+      <div class="checklist-item done" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">About audited — {{ABOUT_SCORE}}</div><div class="item-detail">{{ABOUT_FINDING_SUMMARY}}</div><span class="item-tag tag-done">Done</span></div></div>
+      <div class="checklist-item done" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Skills audited — {{SKILLS_SCORE}}</div><div class="item-detail">{{SKILLS_FINDING_SUMMARY}}</div><span class="item-tag tag-done">Done</span></div></div>
+      <div class="checklist-item done" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Experience audited — {{EXPERIENCE_SCORE}}</div><div class="item-detail">{{EXPERIENCE_FINDING_SUMMARY}}</div><span class="item-tag tag-done">Done</span></div></div>
+      <div class="checklist-item done" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Featured audited — {{FEATURED_SCORE}}</div><div class="item-detail">{{FEATURED_FINDING_SUMMARY}}</div><span class="item-tag tag-done">Done</span></div></div>
+      <div class="checklist-item done" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Banner audited — {{BANNER_SCORE}}</div><div class="item-detail">{{BANNER_FINDING_SUMMARY}}</div><span class="item-tag tag-done">Done</span></div></div>
+    </div>
+  </div>
+
+  <!-- PHASE 2 -->
+  <div class="phase-block">
+    <div class="phase-header">
+      <div>
+        <div class="phase-tag">Phase 2 — Complete</div>
+        <div class="phase-title">Positioning Decisions</div>
+        <div class="phase-desc">Positioning sentence, named entity stack, and tone locked.</div>
+      </div>
+    </div>
+    <div class="step-group">
+      <div class="step-group-title">Locked Decisions</div>
+      <div class="checklist-item done" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Positioning sentence locked</div><div class="item-detail">{{POSITIONING_SENTENCE}}</div><span class="item-tag tag-done">Done</span></div></div>
+      <div class="checklist-item done" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Named entity stack locked</div><div class="item-detail">{{ENTITY_STACK_SUMMARY}}</div><span class="item-tag tag-done">Done</span></div></div>
+      <div class="checklist-item done" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Tone decision locked</div><div class="item-detail">{{TONE_DECISION}}</div><span class="item-tag tag-done">Done</span></div></div>
+    </div>
+  </div>
+
+  <!-- PHASE 3 -->
+  <div class="phase-block">
+    <div class="phase-header">
+      <div>
+        <div class="phase-tag">Phase 3 — Action Required</div>
+        <div class="phase-title">Profile Rewrites — Go Live</div>
+        <div class="phase-desc">All copy is written and locked. These are the implementation actions. Complete in order.</div>
+      </div>
+    </div>
+    <div class="step-group">
+      <div class="step-group-title">Day 1–7 — Complete Before First Post</div>
+      <div class="checklist-item" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Update Headline</div><div class="item-detail">Go to LinkedIn profile → Edit top card → Replace headline field entirely.</div><div class="copy-block"><div class="copy-hint">Copy this exactly</div>{{HEADLINE_REWRITE}}</div><span class="item-tag tag-urgent">Urgent</span></div></div>
+      <div class="checklist-item" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Update About Section</div><div class="item-detail">Go to profile → Edit About → Delete all existing content → Paste new copy in full.</div><span class="item-tag tag-urgent">Urgent</span></div></div>
+      <div class="checklist-item" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Reorder Skills — Top 3 First</div><div class="item-detail">{{SKILLS_TOP3_INSTRUCTIONS}}</div><span class="item-tag tag-urgent">Urgent</span></div></div>
+      <div class="checklist-item" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Update all experience descriptions</div><div class="item-detail">Every role gets 2-4 bullets. Named tools. Active verbs. Outcome-first.</div><span class="item-tag tag-urgent">Urgent</span></div></div>
+      <div class="checklist-item" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Design and upload new Banner</div><div class="item-detail">{{BANNER_INSTRUCTIONS}}</div><div class="copy-block"><div class="copy-hint">Banner copy</div>{{BANNER_COPY}}</div><span class="item-tag tag-urgent">Urgent</span></div></div>
+    </div>
+    <div class="step-group">
+      <div class="step-group-title">Day 7 — First Post + Featured</div>
+      <div class="checklist-item" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Write and publish first build post</div><div class="item-detail">One specific system or workflow. Named tools. First person. Outcome stated. Do not publish a theory post.</div><span class="item-tag tag-urgent">Urgent</span></div></div>
+      <div class="checklist-item" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Feature the published post</div><div class="item-detail">Featured section → Add → Posts → Select the post. Remove one certification to make room.</div><span class="item-tag tag-urgent">Urgent</span></div></div>
+    </div>
+  </div>
+
+  <!-- PHASE 5 — 90 DAY PLAN -->
+  <div class="phase-block">
+    <div class="phase-header">
+      <div>
+        <div class="phase-tag">Phase 5 — Ongoing</div>
+        <div class="phase-title">90-Day Content Launch Plan</div>
+        <div class="phase-desc">Profile is infrastructure. Content is the activation engine.</div>
+      </div>
+    </div>
+    <div class="step-group">
+      <div class="step-group-title">Days 8–30 — Foundation Cluster (3 posts/week)</div>
+      <div class="checklist-item" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Publish 4 Build Posts</div><div class="item-detail">Document a specific system or workflow you built. Named tools. Outcome stated. No theory.</div><span class="item-tag tag-ongoing">Ongoing</span></div></div>
+      <div class="checklist-item" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Publish 4 Contrast Posts</div><div class="item-detail">"Most marketers do X. Here is what I do instead." Draw the line. Your belief system visible.</div><span class="item-tag tag-ongoing">Ongoing</span></div></div>
+      <div class="checklist-item" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Publish 4 Tool Posts</div><div class="item-detail">One tool from your stack per post. Real use case from your actual work.</div><span class="item-tag tag-ongoing">Ongoing</span></div></div>
+    </div>
+    <div class="step-group">
+      <div class="step-group-title">Monthly Health Checks</div>
+      <div class="checklist-item" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Check search appearances growth</div><div class="item-detail">Target: 3x baseline by Day 90. LinkedIn Analytics → Search Appearances.</div><span class="item-tag tag-ongoing">Monthly</span></div></div>
+      <div class="checklist-item" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Audit profile viewer job titles</div><div class="item-detail">Founders, CMOs, operators should dominate. Recruiters = recalibration needed.</div><span class="item-tag tag-ongoing">Monthly</span></div></div>
+      <div class="checklist-item" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Check post save rate</div><div class="item-detail">Target: 1 save per 20 impressions minimum.</div><span class="item-tag tag-ongoing">Monthly</span></div></div>
+      <div class="checklist-item" onclick="toggle(this)"><div class="checkbox"><span class="checkmark">✓</span></div><div class="item-body"><div class="item-title">Run identity coherence check</div><div class="item-detail">Read headline + top 3 skills + 5 most recent posts together. Same story, same person, same audience?</div><span class="item-tag tag-ongoing">Monthly</span></div></div>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>The LinkedIn Alchemist &nbsp;|&nbsp; {{EXEC_NAME}} &nbsp;|&nbsp; {{DATE}}</p>
+</div>
+
+<script>
+function toggle(el) { el.classList.toggle('done'); updateProgress(); }
+function updateProgress() {
+  const all = document.querySelectorAll('.checklist-item');
+  const done = document.querySelectorAll('.checklist-item.done');
+  const total = all.length, completed = done.length, remaining = total - completed;
+  const pct = total > 0 ? Math.round((completed / total) * 100) : 0;
+  document.getElementById('progress-fill').style.width = pct + '%';
+  document.getElementById('progress-text').textContent = completed + ' / ' + total + ' completed';
+  document.getElementById('total-count').textContent = total;
+  document.getElementById('done-count').textContent = completed;
+  document.getElementById('remain-count').textContent = remaining;
+}
+window.onload = updateProgress;
+</script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+{
+  "_comment": "Maps phase keys to knowledge file slugs. Each entry specifies which files (and optionally which sections via #section_name) to load for that phase. The knowledge_loader reads this at startup and caches file content.",
+
+  "phase_0_question": [
+    "01_space_instructions.md#dimension_questions",
+    "06_human_identity_profile.md"
+  ],
+
+  "phase_0_synthesis": [
+    "06_human_identity_profile.md#hip_summary_block"
+  ],
+
+  "phase_0_complete": [
+    "01_space_instructions.md#persona",
+    "06_human_identity_profile.md#hip_summary_block"
+  ],
+
+  "phase_1_classification": [
+    "01_space_instructions.md#360brew_mechanisms",
+    "05_findings_report_template.md#classification_diagnosis",
+    "360brew_research_paper.md#part_iii",
+    "360brew_research_paper.md#part_ix"
+  ],
+
+  "phase_1_section_headline": [
+    "05_findings_report_template.md#section_finding_block",
+    "05_findings_report_template.md#severity_rubric",
+    "360brew_research_paper.md#part_iii"
+  ],
+
+  "phase_1_section_about": [
+    "05_findings_report_template.md#section_finding_block",
+    "360brew_research_paper.md#part_iii",
+    "360brew_research_paper.md#part_v"
+  ],
+
+  "phase_1_section_skills": [
+    "05_findings_report_template.md#section_finding_block",
+    "05_findings_report_template.md#severity_rubric",
+    "360brew_research_paper.md#part_iii"
+  ],
+
+  "phase_1_section_experience": [
+    "05_findings_report_template.md#section_finding_block",
+    "360brew_research_paper.md#part_v"
+  ],
+
+  "phase_1_section_featured": [
+    "05_findings_report_template.md#section_finding_block",
+    "360brew_research_paper.md#part_vi"
+  ],
+
+  "phase_1_section_banner_topcard": [
+    "05_findings_report_template.md#section_finding_block",
+    "360brew_research_paper.md#part_iv"
+  ],
+
+  "phase_1_section_photo": [
+    "05_findings_report_template.md#section_finding_block",
+    "360brew_research_paper.md#part_iv"
+  ],
+
+  "phase_1_section_activity": [
+    "05_findings_report_template.md#section_finding_block",
+    "360brew_research_paper.md#part_vi",
+    "360brew_research_paper.md#part_ix"
+  ],
+
+  "phase_1_closing": [
+    "05_findings_report_template.md#closing_read_block"
+  ],
+
+  "phase_2_positioning_3a": [
+    "07_positioning_workshop.md#step_3a",
+    "06_human_identity_profile.md#hip_summary_block"
+  ],
+
+  "phase_2_positioning_3b": [
+    "07_positioning_workshop.md#step_3b",
+    "360brew_research_paper.md#part_iii"
+  ],
+
+  "phase_2_positioning_3c": [
+    "07_positioning_workshop.md#step_3c"
+  ],
+
+  "phase_3_headline": [
+    "02_sop_universal_profile.md#step_4",
+    "04_profile_rewrite_template.md#section_1"
+  ],
+
+  "phase_3_about": [
+    "02_sop_universal_profile.md#step_5",
+    "04_profile_rewrite_template.md#section_2"
+  ],
+
+  "phase_3_skills": [
+    "02_sop_universal_profile.md#step_6",
+    "04_profile_rewrite_template.md#section_3"
+  ],
+
+  "phase_3_experience": [
+    "02_sop_universal_profile.md#step_7",
+    "04_profile_rewrite_template.md#section_4"
+  ],
+
+  "phase_3_featured": [
+    "02_sop_universal_profile.md#step_8",
+    "04_profile_rewrite_template.md#section_5"
+  ],
+
+  "phase_3_banner": [
+    "02_sop_universal_profile.md#step_9",
+    "04_profile_rewrite_template.md#section_6"
+  ],
+
+  "phase_3_photo": [
+    "02_sop_universal_profile.md#step_10",
+    "04_profile_rewrite_template.md#section_7"
+  ],
+
+  "phase_4_iteration": [
+    "04_profile_rewrite_template.md",
+    "01_space_instructions.md#persona"
+  ],
+
+  "phase_5_content": [
+    "08_90_day_cluster_plan.md",
+    "360brew_research_paper.md#part_vi",
+    "360brew_research_paper.md#part_vii"
+  ]
+}

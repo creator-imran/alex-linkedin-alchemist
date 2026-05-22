@@ -1,0 +1,1872 @@
+[
+  {
+    "subreddit": "netsec",
+    "source": "subreddit_feed",
+    "title": "Reverse-engineering a targeted npm supply chain attack with two-stage C2 \u2014 full forensic analysis",
+    "url": "https://www.reddit.com/r/netsec/comments/1ssmyig/reverseengineering_a_targeted_npm_supply_chain/",
+    "score": 12,
+    "created_at": "2026-04-22T14:21:24.000Z",
+    "body": "",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "netsec",
+    "source": "subreddit_feed",
+    "title": "Extending my access: Abusing installed extensions for post compromise",
+    "url": "https://www.reddit.com/r/netsec/comments/1ssgrac/extending_my_access_abusing_installed_extensions/",
+    "score": 2,
+    "created_at": "2026-04-22T09:45:52.000Z",
+    "body": "",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "netsec",
+    "source": "subreddit_feed",
+    "title": "Quantum Computers Are Not a Threat to 128-bit Symmetric Keys",
+    "url": "https://www.reddit.com/r/netsec/comments/1sryptw/quantum_computers_are_not_a_threat_to_128bit/",
+    "score": 116,
+    "created_at": "2026-04-21T19:52:21.000Z",
+    "body": "",
+    "num_comments": 11
+  },
+  {
+    "subreddit": "netsec",
+    "source": "subreddit_feed",
+    "title": "Two new critical Spinnaker vulns allow RCE and production access",
+    "url": "https://www.reddit.com/r/netsec/comments/1srvol6/two_new_critical_spinnaker_vulns_allow_rce_and/",
+    "score": 6,
+    "created_at": "2026-04-21T18:05:51.000Z",
+    "body": "CVE-2026-32604\u00a0and CVE-2026-32613 are both 10.0 severity vulnerabilities in Spinnaker, which allow attackers to execute arbitrary code and access  production cloud environments and source control.\n\nThey provide an easy  path from a compromised workstation to more sensitive areas. \n\nOur blog post contains a comprehensive technical breakdown and working POCs.",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "netsec",
+    "source": "subreddit_feed",
+    "title": "P4WNED: How Insecure Defaults in Perforce Expose Source Code Across the Internet",
+    "url": "https://www.reddit.com/r/netsec/comments/1srpyuj/p4wned_how_insecure_defaults_in_perforce_expose/",
+    "score": 16,
+    "created_at": "2026-04-21T14:52:27.000Z",
+    "body": "Perforce is source control software used in games, entertainment, and a few engineering sectors. It's particularly useful when large binary assets need to be stored alongside source code. It handles binary assets much better than Git, IMO. However, its one weakness is its terrible security defaults. You will die a bit inside when you see the out-of-the-box behaviour: \"Don't have an account? Let me make one for you!\" and \"Oh, you didn't know by default there is a hidden, read-only 'remote' user t",
+    "num_comments": 3
+  },
+  {
+    "subreddit": "netsec",
+    "source": "subreddit_feed",
+    "title": "Command Execution via Drag-and-Drop in Terminal Emulators",
+    "url": "https://www.reddit.com/r/netsec/comments/1sreolc/command_execution_via_draganddrop_in_terminal/",
+    "score": 3,
+    "created_at": "2026-04-21T05:38:22.000Z",
+    "body": "",
+    "num_comments": 8
+  },
+  {
+    "subreddit": "netsec",
+    "source": "subreddit_feed",
+    "title": "Building a LLM honeypot that monitors all 65535 ports",
+    "url": "https://www.reddit.com/r/netsec/comments/1sqvg44/building_a_llm_honeypot_that_monitors_all_65535/",
+    "score": 40,
+    "created_at": "2026-04-20T17:05:38.000Z",
+    "body": "",
+    "num_comments": 7
+  },
+  {
+    "subreddit": "netsec",
+    "source": "subreddit_feed",
+    "title": "Nasa CFITSIO Fuzzing: Memory Corruptions and a Codex-Assisted Pipeline",
+    "url": "https://www.reddit.com/r/netsec/comments/1sql8z2/nasa_cfitsio_fuzzing_memory_corruptions_and_a/",
+    "score": 4,
+    "created_at": "2026-04-20T10:21:32.000Z",
+    "body": "",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "cybersecurity",
+    "source": "subreddit_feed",
+    "title": "Any thoughts on how Mythos and other AI models identifying vulnerabilities will affect regulated industries like medical equipment?",
+    "url": "https://www.reddit.com/r/cybersecurity/comments/1ssvsko/any_thoughts_on_how_mythos_and_other_ai_models/",
+    "score": 2,
+    "created_at": "2026-04-22T19:34:24.000Z",
+    "body": "It currently can take a year or more to get a patch for a single vulnerability. How will device vendors adapt to the exponential increase in pace of vulnerability disclosures - especially those that have patient impacts. ",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "cybersecurity",
+    "source": "subreddit_feed",
+    "title": "ATT data vendor breach 4/2026",
+    "url": "https://www.reddit.com/r/cybersecurity/comments/1ssv41q/att_data_vendor_breach_42026/",
+    "score": 2,
+    "created_at": "2026-04-22T19:09:49.000Z",
+    "body": "[att.com/notice042026](http://att.com/notice042026)",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "cybersecurity",
+    "source": "subreddit_feed",
+    "title": "Courses on GRC, iso 27001, SOC2 etc\u2026.",
+    "url": "https://www.reddit.com/r/cybersecurity/comments/1ssuveh/courses_on_grc_iso_27001_soc2_etc/",
+    "score": 2,
+    "created_at": "2026-04-22T19:01:20.000Z",
+    "body": "What courses do you generally suggest for this I have done a CS degree but not deep into cybersecurity any thoughts would be helpful",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "cybersecurity",
+    "source": "subreddit_feed",
+    "title": "iOS 26.4.2 fixes bug that allowed deleted notifications to be retrieved",
+    "url": "https://www.reddit.com/r/cybersecurity/comments/1ssuo6r/ios_2642_fixes_bug_that_allowed_deleted/",
+    "score": 1,
+    "created_at": "2026-04-22T18:54:12.000Z",
+    "body": "",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "cybersecurity",
+    "source": "subreddit_feed",
+    "title": "I got this mail and I am worried. Please help me.",
+    "url": "https://www.reddit.com/r/cybersecurity/comments/1ssugyy/i_got_this_mail_and_i_am_worried_please_help_me/",
+    "score": 0,
+    "created_at": "2026-04-22T18:47:01.000Z",
+    "body": "[This is the image.](https://postimg.cc/qzdrktjR)\n\nIts said that my device has been infected with bots/malware.\n\nI did the windows security, virus and threat protection scan and it said no threats.",
+    "num_comments": 7
+  },
+  {
+    "subreddit": "cybersecurity",
+    "source": "subreddit_feed",
+    "title": "The Boy That Cried Mythos: Verification is Collapsing Trust in Anthropic [ What Mythos 200+ pages raport really said ]",
+    "url": "https://www.reddit.com/r/cybersecurity/comments/1sst5g4/the_boy_that_cried_mythos_verification_is/",
+    "score": 92,
+    "created_at": "2026-04-22T18:00:42.000Z",
+    "body": "",
+    "num_comments": 35
+  },
+  {
+    "subreddit": "cybersecurity",
+    "source": "subreddit_feed",
+    "title": "The League of Cyber Defense Champions (LC/DC) Community",
+    "url": "https://www.reddit.com/r/cybersecurity/comments/1ssswue/the_league_of_cyber_defense_champions_lcdc/",
+    "score": 1,
+    "created_at": "2026-04-22T17:52:14.000Z",
+    "body": "We connect **Cyber Defense Champions** (those looking to build security skills in any role) with **Cyber Defense Specialists** (experienced professionals eager to guide and learn together). Through open dialogue, mentorship, and a supportive Slack community, we\u2019re building the next generation of cybersecurity advocates.\n\n**No membership Fee is required. Fully virtual. Open to all.**\n\nIf you care about cybersecurity, growth, and community\u2014LC/DC is for you. Sign up form here: [https://docs.google.",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "cybersecurity",
+    "source": "subreddit_feed",
+    "title": "What has actually worked for you when explaining security value to leadership?",
+    "url": "https://www.reddit.com/r/cybersecurity/comments/1sssrw8/what_has_actually_worked_for_you_when_explaining/",
+    "score": 1,
+    "created_at": "2026-04-22T17:47:35.000Z",
+    "body": "Lately it\u2019s been getting harder and harder to get budgets approved and justify new hires. It often feels like we\u2019re speaking different languages.\n\nA lot of what we do isn\u2019t really visible unless something goes wrong, which makes it hard to communicate the value of our work. We track many metrics internally, but only a small part of them seems to resonate outside the security team.\n\nWhat do you focus on when trying to explain security value to the board? Metrics, incidents or business risk?",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "cybersecurity",
+    "source": "subreddit_feed",
+    "title": "UK government says 100 countries have spyware that can hack people's phones",
+    "url": "https://www.reddit.com/r/cybersecurity/comments/1ssr072/uk_government_says_100_countries_have_spyware/",
+    "score": 22,
+    "created_at": "2026-04-22T16:46:12.000Z",
+    "body": "",
+    "num_comments": 11
+  },
+  {
+    "subreddit": "cybersecurity",
+    "source": "subreddit_feed",
+    "title": "Thoughts on the CyberDefenders CCD certifications?",
+    "url": "https://www.reddit.com/r/cybersecurity/comments/1ssqn0b/thoughts_on_the_cyberdefenders_ccd_certifications/",
+    "score": 1,
+    "created_at": "2026-04-22T16:33:16.000Z",
+    "body": "Looks like a very solid baseline with a lot of hands-on labs, and I'm considering buying some licenses for my team. Would love to hear about people's experiences with these.",
+    "num_comments": 4
+  },
+  {
+    "subreddit": "sysadmin",
+    "source": "subreddit_feed",
+    "title": "Alternatives to MS365 on a global level",
+    "url": "https://www.reddit.com/r/sysadmin/comments/1ssv9wf/alternatives_to_ms365_on_a_global_level/",
+    "score": 0,
+    "created_at": "2026-04-22T19:15:34.000Z",
+    "body": "Hi fellow admins,\n\nthe organisation I work for is mostly EU based, but we will now merge with a US based one, which has colleagues all over the work (USA, Canada, China, India, Australia, EU,..).\n\nBoth organisations are using MS365 at the moment, but we(& Management) want to move away from big US tech companies.  \nKey use case is file sharing and collaboration on documents in daily work life - additional features are just a bonus.\n\nOur preferred solution would have been Nextcloud before the deci",
+    "num_comments": 5
+  },
+  {
+    "subreddit": "sysadmin",
+    "source": "subreddit_feed",
+    "title": "HP EliteBook X/Ultra",
+    "url": "https://www.reddit.com/r/sysadmin/comments/1ssv24t/hp_elitebook_xultra/",
+    "score": 0,
+    "created_at": "2026-04-22T19:07:57.000Z",
+    "body": "We have the first  EliteBook X from HP that\u2019s being marketed with this NPU (AI-Powered Experiences). This is supposed to deliver better performance or battery life, for example. Is that actually the case? Does anyone have experience with these devices?",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "sysadmin",
+    "source": "subreddit_feed",
+    "title": "Do sysadmins here know it all?",
+    "url": "https://www.reddit.com/r/sysadmin/comments/1ssurqn/do_sysadmins_here_know_it_all/",
+    "score": 0,
+    "created_at": "2026-04-22T18:57:43.000Z",
+    "body": "I noticed my knowledge is weak when it comes to Windows/physical servers, in-depth networking knowledge, virtualization etc. I have yet to work on any major physical servers, like Dell or HP.\n\nSpecially this post today, I had to use ai to understand what the post is about.\n\nhttps://www.reddit.com/r/sysadmin/s/T3yZmY6F8C\n\nSimilar to this would be networking posts, are sysadmins generally good with networking or do you hand those tickets over to network engineers(what do you do in small orgs where",
+    "num_comments": 25
+  },
+  {
+    "subreddit": "sysadmin",
+    "source": "subreddit_feed",
+    "title": "What are you doing to block Gmail spam?",
+    "url": "https://www.reddit.com/r/sysadmin/comments/1ssur3f/what_are_you_doing_to_block_gmail_spam/",
+    "score": 1,
+    "created_at": "2026-04-22T18:57:02.000Z",
+    "body": "We get so much Gmail spam where I work. Pretending to be employees. Asking HR to change their direct deposit info ( he doesn\u2019t fall for it ), pretending to be our CEO, etc, ALL THE TIME. \n\nWe use Defender for Endpoint for our security and I\u2019ve went into Exchange Admin Center and Defender Portal and configured all sorts anti-spam, anti-phishing, anti-impersonation for C-Suite users, etc\n\nBut we can\u2019t just block all Gmail, yahoo, etc and these attackers just create a new free email every time. \n\nH",
+    "num_comments": 15
+  },
+  {
+    "subreddit": "sysadmin",
+    "source": "subreddit_feed",
+    "title": "Windows kiosk mode via ppkg",
+    "url": "https://www.reddit.com/r/sysadmin/comments/1ssumnt/windows_kiosk_mode_via_ppkg/",
+    "score": 1,
+    "created_at": "2026-04-22T18:52:43.000Z",
+    "body": "Hello, I'm working on a college project and I want to enable Windows Kiosk Mode multi-app on a Windows 11 Education VM. I consulted some AIs and YouTube videos that say it's possible to do it via PPKG using WCD. However, when I create the PPKG file with the XML and install it on the machine that will be the kiosk, I restart and the mode is not applied. Can you help me? Does Windows 11 Education really accept Kiosk Mode multi-app via PPKG? Thank you.",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "sysadmin",
+    "source": "subreddit_feed",
+    "title": "Sysadmin wants every Windows server to be a fileserver for redundancy?",
+    "url": "https://www.reddit.com/r/sysadmin/comments/1ssu2nq/sysadmin_wants_every_windows_server_to_be_a/",
+    "score": 17,
+    "created_at": "2026-04-22T18:32:51.000Z",
+    "body": "I'm still fairly new to this field, so please forgive me if I'm being an idiot. I am being trained to take the sysadmin's position at a small company because he is retiring. Every server, including the domain controllers have virtual drives added in Proxmox that are 2tb each and these serve as the network file shares.\n\nToday I asked why we don't make a big NAS, connect it to one server via iSCSI and put all of the file shares there so we could reboot the DCs without knocking users off and also s",
+    "num_comments": 85
+  },
+  {
+    "subreddit": "sysadmin",
+    "source": "subreddit_feed",
+    "title": "Direct Send nightmare",
+    "url": "https://www.reddit.com/r/sysadmin/comments/1sst6uz/direct_send_nightmare/",
+    "score": 1,
+    "created_at": "2026-04-22T18:01:55.000Z",
+    "body": "Microsoft\u2019s forcing this on last year has made our work really hard trying to identify the path of the spoof \n\nThe EHLO header of 127.0.0.1 isn\u2019t helping at all\u2026\n\nHow bad is the fallout for y\u2019all? ",
+    "num_comments": 11
+  },
+  {
+    "subreddit": "sysadmin",
+    "source": "subreddit_feed",
+    "title": "w32tm /monitor shows RefID: (unknown) [0x1D7B9133] on child domain PDC \u2014 is this a misconfiguration?",
+    "url": "https://www.reddit.com/r/sysadmin/comments/1sssdff/w32tm_monitor_shows_refid_unknown_0x1d7b9133_on/",
+    "score": 1,
+    "created_at": "2026-04-22T17:33:46.000Z",
+    "body": "I'm doing a NTP audit on our AD forest and noticed something odd in the `w32tm /monitor` output. Our child domain PDC (`HQDC02.ad.corp.local`) shows `RefID: (unknown) [0x1D7B9133]` while every other DC in the domain shows a proper hostname as RefID.\n\n**Environment:**\n- Forest root domain: `corp.local` \u2014 physical PDC is `HQ-ROOTDC01.corp.local`\n- Child domain: `ad.corp.local` \u2014 PDC is `HQDC02.ad.corp.local` (virtual machine)\n- Child domain PDC is **not** syncing from the forest root PDC \u2014 it goes",
+    "num_comments": 3
+  },
+  {
+    "subreddit": "sysadmin",
+    "source": "subreddit_feed",
+    "title": "Outlook Classic can\u2019t read encrypted messages from other tenants",
+    "url": "https://www.reddit.com/r/sysadmin/comments/1sss958/outlook_classic_cant_read_encrypted_messages_from/",
+    "score": 1,
+    "created_at": "2026-04-22T17:29:37.000Z",
+    "body": "I was able to open the same messages using OWA and also the Outlook Mobile app, but the message won\u2018t open in Outlook Classic and you are then redirected to use the encryption portal.\n\nI found this known bug page.\n\n[https://support.microsoft.com/en-us/office/classic-outlook-recipients-are-unable-to-open-encrypt-only-emails-cb75e2de-adac-4769-b02c-b9d2f0682791](https://support.microsoft.com/en-us/office/classic-outlook-recipients-are-unable-to-open-encrypt-only-emails-cb75e2de-adac-4769-b02c-b9d2",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "sysadmin",
+    "source": "subreddit_feed",
+    "title": "Could KB5082142 break NIC teams? [Server 2022]",
+    "url": "https://www.reddit.com/r/sysadmin/comments/1sss1k6/could_kb5082142_break_nic_teams_server_2022/",
+    "score": 6,
+    "created_at": "2026-04-22T17:22:18.000Z",
+    "body": "Spent today fighting two physical Domain Controllers on our network (Dell servers - R250 and R350) that appear since KB5082142 have had broken NIC Teaming. \n\nThe NIC teams were just standard Server 2022 NIC Teams using the two 1GB Embedded Broadcom NICs in Switch Independent mode and Dynamic Load Balancing mode. \n\nAfter rebooting noticed that the machines continued to appear offline, not replying to Pings. On the server the Team NIC had gone to disabled. If you tried to enable it reverted to dis",
+    "num_comments": 12
+  },
+  {
+    "subreddit": "devops",
+    "source": "subreddit_feed",
+    "title": "What\u2019s the last PR that passed review & CI and still broke something?",
+    "url": "https://www.reddit.com/r/devops/comments/1ssv435/whats_the_last_pr_that_passed_review_ci_and_still/",
+    "score": 0,
+    "created_at": "2026-04-22T19:09:52.000Z",
+    "body": "As PRs volume is outrunning reviwer capacity, how are your teams dealing with it? Current tools like coderabbit, grapgite etc are helpful but still noisy and dont really have deep prod context. Would love to know if  you had a PR that got LGTM + passed CI\n\nbut still caused a bug / incident after merge?\n\nWhat actually went wrong in that case?\n\nTrying to understand where current PR validation breaks in practice. Thanx for any input.",
+    "num_comments": 2
+  },
+  {
+    "subreddit": "devops",
+    "source": "subreddit_feed",
+    "title": "Feeling overwhelmed.",
+    "url": "https://www.reddit.com/r/devops/comments/1ssuznf/feeling_overwhelmed/",
+    "score": 4,
+    "created_at": "2026-04-22T19:05:33.000Z",
+    "body": "I\u200b landed a \"junior\u200b devops\" role having a \u200bmodest background in web development. \u200bI'm about a couple months \u200bin and \u200bstill haven't finished onboarding. I still don't have admin access to\u200b our eks clusters, but am getting tickets that require me to test against them, \u200bso I have to bother someone else to check the cluster for me \u200bfor every little thing \u200bI want to test.\n\nI'm leagues behind my teammates who have been doing this for decades, they're very helpful when I ask questions\u200b but they're typ",
+    "num_comments": 7
+  },
+  {
+    "subreddit": "devops",
+    "source": "subreddit_feed",
+    "title": "I feel like I am behind in DevOps after this conversation",
+    "url": "https://www.reddit.com/r/devops/comments/1sst8hn/i_feel_like_i_am_behind_in_devops_after_this/",
+    "score": 4,
+    "created_at": "2026-04-22T18:03:30.000Z",
+    "body": "I had a nice chat with my teammate who does not have any coding background. I built a brand new CI/CD pipeline which is used to deploy resources in AWS. He told me that I am doing it the old way. He said that the new way our team must do is to use an existing tool like ArgoCD and then teach our developers to use it. Am I really behind? I feel like, I am building automation tools based from what developers would like to have and I was told I'm doing the old way. Am I missing something? Please let",
+    "num_comments": 43
+  },
+  {
+    "subreddit": "devops",
+    "source": "subreddit_feed",
+    "title": "ALB returns 503 Service Unavailable even though EC2 + Nginx + Docker app works via public IP",
+    "url": "https://www.reddit.com/r/devops/comments/1sssscp/alb_returns_503_service_unavailable_even_though/",
+    "score": 1,
+    "created_at": "2026-04-22T17:48:01.000Z",
+    "body": "I\u2019m facing a persistent ALB issue and need help isolating the root cause.\n\n# Setup\n\n* AWS EC2 (Ubuntu)\n* Docker Compose (3 services: frontend (nginx), backend (Node/Express), DB)\n* Application Load Balancer (ALB)\n* Target group \u2192 EC2 instance on port 80\n* Health check path: `/` \u2192 **Healthy**\n\n# Architecture\n\n    Client \u2192 ALB \u2192 EC2:80 \u2192 Nginx (frontend container)\n                           \u2514\u2500\u2500 /api \u2192 backend:5000\n    \n\n# What works\n\n* `curl` [`http://localhost`](http://localhost) \u2192 200 OK\n* `curl",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "devops",
+    "source": "subreddit_feed",
+    "title": "Needed an OTel trace analyzer that detects N+1 and other anti-patterns from OTLP, Jaeger, Zipkin and Tempo, and wondering about the reliability ceiling of passive capture",
+    "url": "https://www.reddit.com/r/devops/comments/1ssob4p/needed_an_otel_trace_analyzer_that_detects_n1_and/",
+    "score": 2,
+    "created_at": "2026-04-22T15:10:15.000Z",
+    "body": "It reads OTel traces and detects N+1 SQL, N+1 HTTP, redundant calls, slow queries, excessive fanout, chatty services, pool saturation, serialized calls. Protocol-level, so it works across Java/JPA, .NET/EF Core, Rust/SeaORM without per-runtime instrumentation.\n\nThree modes: CI batch with a quality gate, central OTel Collector, sidecar. Outputs text, JSON, or SARIF for GitHub/GitLab code scanning. Prometheus metrics with Grafana Exemplars pointing back to trace IDs.\n\nRepo: [https://github.com/rob",
+    "num_comments": 8
+  },
+  {
+    "subreddit": "devops",
+    "source": "subreddit_feed",
+    "title": "Anyone else frustrated with Google Meet chat disappearing? Built a quick fix",
+    "url": "https://www.reddit.com/r/devops/comments/1ssmja2/anyone_else_frustrated_with_google_meet_chat/",
+    "score": 0,
+    "created_at": "2026-04-22T14:05:49.000Z",
+    "body": "I kept running into a problem during meetings:\n\nImportant links, decisions, and action items get shared in Google Meet chat\u2026 and then they\u2019re just gone.\n\nSo I built a small Chrome extension to fix that.\n\nIt automatically:\n\n\\- Saves the full meeting chat\n\n\\- Extracts shared links\n\n\\- Lets you turn messages into tasks\n\n\\- Export everything after the meeting\n\nNo signups, just works locally.\n\nI\u2019m trying to make it actually useful for dev workflows (not another bloated meeting tool), so I\u2019d really ap",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "devops",
+    "source": "subreddit_feed",
+    "title": "Some incident management tool for alerts deduplication and Slack notifications with SSO?",
+    "url": "https://www.reddit.com/r/devops/comments/1ssjh25/some_incident_management_tool_for_alerts/",
+    "score": 3,
+    "created_at": "2026-04-22T12:03:39.000Z",
+    "body": "Hey guys, I'm looking for a tool that would deduplicate alerts from Grafana, create posts in a specific Slack channel, and update the alerts and the posts bi-directionally. No on-call schedule, calls, SMS, AIOps, and similar stuff is needed.\n\nFor the \"bi-directionally\", I'll clarify what I mean with an example. When an engineer marks an alert as acknowledged or resolved in Slack, it's updated accordingly in Grafana. When it's done on Grafana side, the alert message is updated in Slack.\n\nOIDC int",
+    "num_comments": 4
+  },
+  {
+    "subreddit": "devops",
+    "source": "subreddit_feed",
+    "title": "Should i hide my previous experiences?",
+    "url": "https://www.reddit.com/r/devops/comments/1ssgre3/should_i_hide_my_previous_experiences/",
+    "score": 15,
+    "created_at": "2026-04-22T09:46:03.000Z",
+    "body": "Hi\n\nI  have 6+ years of experience as a Devops engineer and in total 11 years of experience. Previously was into IT infrastructure. Started as a Network engineer and then to senior system administration.\n\nMy concern are if i show more experience will be difficult to find a new job. Recruiter may think of the budgets constraint.",
+    "num_comments": 27
+  },
+  {
+    "subreddit": "devops",
+    "source": "subreddit_feed",
+    "title": "podman - verify cosigne signature",
+    "url": "https://www.reddit.com/r/devops/comments/1ssgghf/podman_verify_cosigne_signature/",
+    "score": 2,
+    "created_at": "2026-04-22T09:28:35.000Z",
+    "body": "i'm going in circles. i need to sign images, and to make podman pull and run them only if signature is verified.\n\ni have local docker repo, zot.  \ni have signed images  \nsigned with  \nFLAGS=(\n\n\"--key\" \"$KEY\\_FILE\"\n\n\"--tlog-upload=false\"\n\n\"--use-signing-config=false\"\n\n\"--allow-http-registry=true\"\n\n\"--registry-referrers-mode=legacy\"\n\n\"${ANNOTATIONS\\[@\\]}\"\n\n)  \ncosign sign \"${FLAGS\\[@\\]}\" \"$IMAGE\"  \n(i also tried without \"--registry-referrers-mode=legacy\", no difference)\n\ncosigne verify work just f",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "devops",
+    "source": "subreddit_feed",
+    "title": "pgserve 1.1.11 through 1.1.13 are compromised, and the code is surprisingly clean",
+    "url": "https://www.reddit.com/r/devops/comments/1ssbhl8/pgserve_1111_through_1113_are_compromised_and_the/",
+    "score": 76,
+    "created_at": "2026-04-22T04:47:25.000Z",
+    "body": "Supply chain attacks are having a moment.\n\nThe postinstall script is a 41KB credential stealer. What's interesting is there's no obfuscation at all. No eval, no\u00a0atob, no curl piped to shell. Just well written javascript using standard node APIs. require('https'), execSync, fs.readFileSync, crypto.publicEncrypt. \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0\n\nIt grabs \\~/.npmrc, \\~/.aws/credentials, \\~/.ssh/, chrome login databases, crypto wallets. Encrypts with",
+    "num_comments": 7
+  },
+  {
+    "subreddit": "IAM",
+    "source": "subreddit_feed",
+    "title": "AI agent skill for writing authorization policies",
+    "url": "https://www.reddit.com/r/iam/comments/1ssnpu5/ai_agent_skill_for_writing_authorization_policies/",
+    "score": 0,
+    "created_at": "2026-04-22T14:49:10.000Z",
+    "body": "Hey community! Team and I released a skill I wanted to share here, since I do believe it'll be relevant.\u00a0\n\n  \nIt asks clarifying questions about what each role actually needs, then pushes toward attributes and conditions rather than proliferating new roles. \"admins can do everything\" triggers a pushback. does admin really need delete? should it be a separate super-admin? are there resources this role should never touch? it's the same conversation an experienced IAM practitioner would have with a",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "IAM",
+    "source": "subreddit_feed",
+    "title": "Entry level IAM jobs",
+    "url": "https://www.reddit.com/r/iam/comments/1srti5a/entry_level_iam_jobs/",
+    "score": 9,
+    "created_at": "2026-04-21T16:52:51.000Z",
+    "body": "Hi,\n\nI just started looking into IAM roles. I\u2019m not into coding. I worked as medical coder for 1 year . I recently completed my masters in information technology and management. I\u2019m looking for stable career, kind of work where there\u2019s no emergency. I\u2019ve applied for several IAM analyst roles that highlighted 0-1 year experience. I applied with right keywords, Ats format, built connections on LinkedIn but I don\u2019t see any sign. Can anyone please explain where should I start from to build skills on",
+    "num_comments": 8
+  },
+  {
+    "subreddit": "IAM",
+    "source": "subreddit_feed",
+    "title": "Offboarding Gaps...How to Audit and Fix Orphaned Shadow IT Access",
+    "url": "https://www.reddit.com/r/iam/comments/1srgwba/offboarding_gapshow_to_audit_and_fix_orphaned/",
+    "score": 3,
+    "created_at": "2026-04-21T07:44:51.000Z",
+    "body": "Offboarded someone in November. Okta disabled same day. Manager notified. Ticket closed.\n\nSix weeks later an access review flagged activity in an internal project tool we built years ago. Turns out it has its own auth and was never tied into anything central.\n\nWhen we disabled the main account, we assumed it covered everything. It didn't.\n\nChecked our offboarding checklist. The app wasn't on it. It existed before the checklist and never made it in. Nobody maintaining the process even knew it was",
+    "num_comments": 4
+  },
+  {
+    "subreddit": "IAM",
+    "source": "subreddit_feed",
+    "title": "Multi-tenant Entra ID governance in multi-brand orgs \u2014 how do you enforce global controls?",
+    "url": "https://www.reddit.com/r/iam/comments/1sqip0s/multitenant_entra_id_governance_in_multibrand/",
+    "score": 1,
+    "created_at": "2026-04-20T07:49:50.000Z",
+    "body": "",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "IAM",
+    "source": "subreddit_feed",
+    "title": "C2 Identity",
+    "url": "https://www.reddit.com/r/iam/comments/1sqgdpm/c2_identity/",
+    "score": 1,
+    "created_at": "2026-04-20T05:38:15.000Z",
+    "body": "I'm using C2 Identity as an IdP for my small business. It works flawlessly with most of my use cases, but now I'm running into trouble where the SP doesn't support SAML and C2 doesn't support OIDC... I really don't want to migrate to another IdP since that sounds like a lot of effort and room for error. What option do I have now? ",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "aws",
+    "source": "subreddit_feed",
+    "title": "The invisible engineering behind Lambda\u2019s network",
+    "url": "https://www.reddit.com/r/aws/comments/1ssvgqi/the_invisible_engineering_behind_lambdas_network/",
+    "score": 5,
+    "created_at": "2026-04-22T19:22:26.000Z",
+    "body": "",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "aws",
+    "source": "subreddit_feed",
+    "title": "Has anyone else had an AWS EC2 quota increase request sit in \u201cWIP\u201d for ~14 days?",
+    "url": "https://www.reddit.com/r/aws/comments/1ssujha/has_anyone_else_had_an_aws_ec2_quota_increase/",
+    "score": 1,
+    "created_at": "2026-04-22T18:49:31.000Z",
+    "body": "having this issue rn want to know if it is normal, i'm on free support but i have thousands of dollars worth of credits in my account",
+    "num_comments": 4
+  },
+  {
+    "subreddit": "aws",
+    "source": "subreddit_feed",
+    "title": "Urgent Account Suspension",
+    "url": "https://www.reddit.com/r/aws/comments/1ssrr05/urgent_account_suspension/",
+    "score": 0,
+    "created_at": "2026-04-22T17:12:13.000Z",
+    "body": "My case ID is 177686345300236\n\nI have registered for an AWS account yesterday (I am root and IAM)\n\nI have claimed the $180 in free credits, and have been hosting 2 EC2 instances for roughly $10 a day. \n\nI recently got an e-mail claiming \u201cWe couldn\u2019t validate details about your AWS account, so we suspended your account\u201d\n\nPlease mark this as urgent and call the number I have put in the ticket. Thank you",
+    "num_comments": 5
+  },
+  {
+    "subreddit": "aws",
+    "source": "subreddit_feed",
+    "title": "As a developer, what to do in AWS summit",
+    "url": "https://www.reddit.com/r/aws/comments/1ssp7x3/as_a_developer_what_to_do_in_aws_summit/",
+    "score": 4,
+    "created_at": "2026-04-22T15:42:50.000Z",
+    "body": "Im a developer, attending aws summit bangalore technical edition tomorrow, what should i look out for ?\n\nAnyone attending tomorrow ?",
+    "num_comments": 7
+  },
+  {
+    "subreddit": "aws",
+    "source": "subreddit_feed",
+    "title": "No reply for support case",
+    "url": "https://www.reddit.com/r/aws/comments/1ssj5ex/no_reply_for_support_case/",
+    "score": 3,
+    "created_at": "2026-04-22T11:49:11.000Z",
+    "body": "I'm having account access issues with my AWS account on both iam roles and root user. I've opened up a support case (177664738200163) and it's been over 48 hours and I've had no reply. I'm getting alerts from my billing is going above expected and I can't even get into my account. Does anyone know how to escalate or reach out to a representative?",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "aws",
+    "source": "subreddit_feed",
+    "title": "S3 CORS config blocking fetch() requests from a third-party tool: here's what's happening and how to fix it",
+    "url": "https://www.reddit.com/r/aws/comments/1sshcbm/s3_cors_config_blocking_fetch_requests_from_a/",
+    "score": 0,
+    "created_at": "2026-04-22T10:18:46.000Z",
+    "body": "If a signed S3 URL works fine when you open it directly in a browser tab but fails when a third-party tool tries to load it programmatically, the problem is almost always CORS.\n\n**Why the two behave differently**\n\nBrowser tab navigation and `fetch()` are handled differently. Pasting a URL into the address bar triggers a top-level navigation, CORS rules don't apply. When a tool loads a file programmatically using `fetch()`, the browser sends a preflight request to S3 first. If your bucket's CORS ",
+    "num_comments": 3
+  },
+  {
+    "subreddit": "aws",
+    "source": "subreddit_feed",
+    "title": "VPN failover to AWS",
+    "url": "https://www.reddit.com/r/aws/comments/1ssg6rz/vpn_failover_to_aws/",
+    "score": 1,
+    "created_at": "2026-04-22T09:12:44.000Z",
+    "body": "hey  \nI have no AWS experience, but now we built 2 route based s2s VPN tunnels from a branch site to 2 different AWS public IPs.\n\nThe idea was to have a primary / backup usage for these tunnels, but I was told that I can send  the traffic on whichever tunnel I would like to because AWS will send the response on the tunnel from where the initial traffic arrived through. Sounds something like a session table in AWS to select the route back.\n\nIt sound pretty weird to me. Is there such thing? I didn",
+    "num_comments": 4
+  },
+  {
+    "subreddit": "aws",
+    "source": "subreddit_feed",
+    "title": "How do you guys think about traffic cost vs actual value on AWS setups.",
+    "url": "https://www.reddit.com/r/aws/comments/1ssahvm/how_do_you_guys_think_about_traffic_cost_vs/",
+    "score": 8,
+    "created_at": "2026-04-22T03:58:05.000Z",
+    "body": "I have been running a small project on AWS and recently started paying more attention to traffic patterns.Not just volume, but how much that traffic is actually worth compared to what I am spending on infra.For example, some spikes look good in CloudWatch, but when I look deeper, they do not really justify the extra load and cost.On the other hand, steady traffic feels more predictable and easier to manage.\n\n\n\nNow I am trying to understand if it makes more sense to optimize for stable usage inst",
+    "num_comments": 14
+  },
+  {
+    "subreddit": "aws",
+    "source": "subreddit_feed",
+    "title": "Built a CLI to stop Googling SSM syntax every time I need to get into an EC2 instance",
+    "url": "https://www.reddit.com/r/aws/comments/1sryrm4/built_a_cli_to_stop_googling_ssm_syntax_every/",
+    "score": 0,
+    "created_at": "2026-04-21T19:54:12.000Z",
+    "body": "I'm a cloud infra engineer and for the longest time our team's workflow for getting onto an EC2 was either remembering the exact\u00a0`aws ssm start-session --target i-xxxxxxx`\u00a0syntax (which I never could), or logging into the AWS console and clicking through to the instance connect browser terminal like it's 2010.\n\nSo I built\u00a0`ssmctl`\u00a0to make it feel normal:\n\n    ssmctl connect web-1\n    ssmctl run web-1 -- uname -a\n    ssmctl cp ./config.yml web-1:/tmp/config.yml\n\nAll you need to remember is the in",
+    "num_comments": 5
+  },
+  {
+    "subreddit": "aws",
+    "source": "subreddit_feed",
+    "title": "No errors, yet edits to Route53 MX records not getting saved",
+    "url": "https://www.reddit.com/r/aws/comments/1srxfra/no_errors_yet_edits_to_route53_mx_records_not/",
+    "score": 1,
+    "created_at": "2026-04-21T19:06:31.000Z",
+    "body": "Noticed some MX records for some domains I manage in Route53 had FQDNs without the final \".\" as they should have, and edited those records to add it. AWS seemed happy with the updates (no errors reported on save), however the records haven't changed. I even waited 24 hours to see if there was some sort of big delay. Is AWS doing something funny when an FQDN lacks a \".\" and then is added later? And does the lack of a final \".\" for a FQDN not matter to Route53 for some reason?",
+    "num_comments": 6
+  },
+  {
+    "subreddit": "azure",
+    "source": "subreddit_feed",
+    "title": "Azure Function (Container App) dumping queue messages straight to poison queue during scale events \u2014 never even hit the logs",
+    "url": "https://www.reddit.com/r/AZURE/comments/1ssun7u/azure_function_container_app_dumping_queue/",
+    "score": 3,
+    "created_at": "2026-04-22T18:53:13.000Z",
+    "body": "Hoping someone has run into this one before because it's driving me up the wall.\n\nSetup:\n\n* Azure Function running in a Container App\n* Triggered by an Azure Storage Queue\n* Scaling rule: min 1 replica, max 10, scale out when queue depth hits 10\n* All bindings / host.json settings are defaults (maxDequeueCount = 5, visibilityTimeout defaults, etc.)\n\nThe problem: Whenever the Container App scales up OR down, a batch of messages ends up in the poison queue. What's weird is that these messages don'",
+    "num_comments": 3
+  },
+  {
+    "subreddit": "azure",
+    "source": "subreddit_feed",
+    "title": "Deploy the new Azure Container Apps Flexible Workload Profiles using Azure Bicep",
+    "url": "https://www.reddit.com/r/AZURE/comments/1sstueq/deploy_the_new_azure_container_apps_flexible/",
+    "score": 1,
+    "created_at": "2026-04-22T18:24:39.000Z",
+    "body": "Azure Container Apps offers a fully managed, serverless environment for running containerized applications, eliminating the hassle of managing infrastructure. I recently discovered a new feature called Flexible profile (preview), which blends the billing and setup simplicity of the Consumption profile with many of the performance characteristics of the Dedicated profiles. Flexible profiles are billed like the Consumption profile plus a dedicated management fee. They run in a single tenant comput",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "azure",
+    "source": "subreddit_feed",
+    "title": "I have $40K worth of Azure credits that expire in the next 90 days, and I won\u2019t be able to use all of them.",
+    "url": "https://www.reddit.com/r/AZURE/comments/1sstey0/i_have_40k_worth_of_azure_credits_that_expire_in/",
+    "score": 0,
+    "created_at": "2026-04-22T18:09:48.000Z",
+    "body": "I\u2019m offering them at a **discounted rate** to move quickly. If this could be useful for you or your team, let me know ASAP\u2014happy to share details.",
+    "num_comments": 10
+  },
+  {
+    "subreddit": "azure",
+    "source": "subreddit_feed",
+    "title": "Is shared public cloud still viable for PHI access controls",
+    "url": "https://www.reddit.com/r/AZURE/comments/1ssolov/is_shared_public_cloud_still_viable_for_phi/",
+    "score": 1,
+    "created_at": "2026-04-22T15:20:44.000Z",
+    "body": "Went through a compliance review and a few workloads came out looking hard to defend in a shared environment. Nothing critical, but enough to start questioning whether public cloud is the right long term fit for anything touching PHI or requiring tight access controls.\n\nSpecialty cloud has come up as an option we hadn't looked at seriously before. Has anyone gone that route? Did it actually simplify the compliance picture or just shift the problem somewhere else?",
+    "num_comments": 2
+  },
+  {
+    "subreddit": "azure",
+    "source": "subreddit_feed",
+    "title": "Azure .NET Functions vs .NET API  ?  When are people using one over the other?",
+    "url": "https://www.reddit.com/r/AZURE/comments/1ssmn95/azure_net_functions_vs_net_api_when_are_people/",
+    "score": 2,
+    "created_at": "2026-04-22T14:09:51.000Z",
+    "body": "A .NET API can have a background service already. Are people still using Azure .NET Functions?  \n\nMaybe .NET function is for a simple static web page that needs to do some server side functionality without bringing in a while .NET project?  ",
+    "num_comments": 13
+  },
+  {
+    "subreddit": "azure",
+    "source": "subreddit_feed",
+    "title": "Azure_Firewall",
+    "url": "https://www.reddit.com/r/AZURE/comments/1sslwfk/azure_firewall/",
+    "score": 2,
+    "created_at": "2026-04-22T13:42:19.000Z",
+    "body": "Dears,\n\n  \nRegarding to Premium Sku of azure FW, there is a lot of features like threat intelligence, tls inspection ......etc.\n\nhere I have conflict with below points:\n\n\n\n1- threat intelligence working with both direction inbound and outbound and based on src, dst ips.\n\n  \n2- tls inspection working only outbound traffic only?\n\n  \nRegards,\n\n  \n",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "azure",
+    "source": "subreddit_feed",
+    "title": "Shipped what you asked for last week \u2014 round 2, what's missing?",
+    "url": "https://www.reddit.com/r/AZURE/comments/1sslb0i/shipped_what_you_asked_for_last_week_round_2/",
+    "score": 1,
+    "created_at": "2026-04-22T13:19:37.000Z",
+    "body": "Last week, I asked which Azure services people here use most. I took that feedback and pushed InfraLens further toward the Azure workflows that seemed to matter most.\n\nInfraLens is an open-source desktop app for cloud/platform operators. The idea is to bring cloud resource inspection, Terraform/OpenTofu context, and terminal workflows closer together, instead of constantly switching between the portal, IaC files, and CLI sessions.\n\nOn the Azure side, the repo now has coverage around:\n\n* Subscrip",
+    "num_comments": 4
+  },
+  {
+    "subreddit": "azure",
+    "source": "subreddit_feed",
+    "title": "GitHub - floci-io/floci-az: Light, fluffy, and always free - Azure Local Emulator",
+    "url": "https://www.reddit.com/r/AZURE/comments/1ssju0d/github_flociioflociaz_light_fluffy_and_always/",
+    "score": 16,
+    "created_at": "2026-04-22T12:19:33.000Z",
+    "body": "We built an open-source Azure local emulator for faster dev workflows, I am looking for feedback.\n\n ",
+    "num_comments": 15
+  },
+  {
+    "subreddit": "azure",
+    "source": "subreddit_feed",
+    "title": "Tenant has been blocked due to inactivity",
+    "url": "https://www.reddit.com/r/AZURE/comments/1ssenlq/tenant_has_been_blocked_due_to_inactivity/",
+    "score": 4,
+    "created_at": "2026-04-22T07:43:37.000Z",
+    "body": "One of my dev tenant got blocked. Is there a way to recover or I just forget it. \n\n  \nError message: interaction\\_required: AADSTS5000225: This tenant has been blocked due to inactivity. To learn more about tenant lifecycle policies, see [https://aka.ms/TenantLifecycle](https://aka.ms/TenantLifecycle) Trace ID: dd1c5e2b-0878-40a7-ac88-a8b17b351000 Correlation ID: 019db41f-1a82-77e8-8b6f-a1f9faa04482 Timestamp: 2026-04-22 07:37:38Z",
+    "num_comments": 3
+  },
+  {
+    "subreddit": "azure",
+    "source": "subreddit_feed",
+    "title": "Special Azure support added to Claude Code Skill for Terraform (TerraShark)",
+    "url": "https://www.reddit.com/r/AZURE/comments/1ss2bc1/special_azure_support_added_to_claude_code_skill/",
+    "score": 6,
+    "created_at": "2026-04-21T22:02:59.000Z",
+    "body": "A week ago I posted about TerraShark, my Claude Code / Codex skill for Terraform and OpenTofu. In the comments you requested support for trusted modules, so I've added it! \n\nFirst a mini recap:\n\n* Most Terraform skills load thousands of tokens into every conversation, burning through your tokens with no benefit\n* That's why I've built TerraShark, a Claude Code/Codex Skill for Terraform\n* TerraShark takes a different approach: the agent first diagnoses the likely failure mode (identity churn, sec",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "googlecloud",
+    "source": "subreddit_feed",
+    "title": "What *are* the best practices for limiting overnight AI spend if a key is compromised?",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1ssuquw/what_are_the_best_practices_for_limiting/",
+    "score": 2,
+    "created_at": "2026-04-22T18:56:48.000Z",
+    "body": "We've all seen the stories on this subreddit, and I think we're all afraid it will happen to us. But there's so much confusing documentation out there - do we set quotas in AI studio if we already have a broader Google Cloud project? Do quota systems even work, or are they just alerting without any hard cutoffs? What link do we go to to actually set hard cutoffs preemptively?\n\nIt's quite clear that Google isn't incentivized to make this easy for us to prevent - even if many of us can't pay, they",
+    "num_comments": 2
+  },
+  {
+    "subreddit": "googlecloud",
+    "source": "subreddit_feed",
+    "title": "Difference between oAuth and CASA",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1ssup68/difference_between_oauth_and_casa/",
+    "score": 1,
+    "created_at": "2026-04-22T18:55:11.000Z",
+    "body": "",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "googlecloud",
+    "source": "subreddit_feed",
+    "title": "Prepayment Question",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1sssis7/prepayment_question/",
+    "score": 0,
+    "created_at": "2026-04-22T17:38:55.000Z",
+    "body": "Hello, recently I made a Google Cloud account and tried to get into the free trial, but I changed my mind after I saw the prepayment. It doesn't let me cancel the subscription or take off my card, so I was wondering if the prepayment is done automatically or if I can just leave it there since I don't really mind it as long as I'm not charged.",
+    "num_comments": 2
+  },
+  {
+    "subreddit": "googlecloud",
+    "source": "subreddit_feed",
+    "title": "Why is the verification failing?",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1ssr5nr/why_is_the_verification_failing/",
+    "score": 1,
+    "created_at": "2026-04-22T16:51:39.000Z",
+    "body": "I\u2019m trying to setup a billing account but the security code they sent doesn\u2019t work. Plus it\u2019s obviously 5 digits only :\u2019) \nI\u2019ve tried adding 0 in front and at the back of the number but they don\u2019t work.",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "googlecloud",
+    "source": "subreddit_feed",
+    "title": "Follow-up: I added more Google Cloud coverage based on your feedback",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1ssldd2/followup_i_added_more_google_cloud_coverage_based/",
+    "score": 2,
+    "created_at": "2026-04-22T13:22:01.000Z",
+    "body": "Last week, I asked which Google Cloud services people here use the most. The responses were useful, so I spent time improving InfraLens around the services and workflows that came up.\n\nFor context, InfraLens is an open-source desktop app I\u2019m building for cloud/platform operators. The goal is to sit between the cloud console, Terraform/OpenTofu, and terminal workflows, so you can inspect resources and keep context without jumping across a dozen tabs.\n\nOn the Google Cloud side, the repo now has wo",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "googlecloud",
+    "source": "subreddit_feed",
+    "title": "Twilio Segment + Google Ads integration",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1ssi48m/twilio_segment_google_ads_integration/",
+    "score": 1,
+    "created_at": "2026-04-22T10:59:26.000Z",
+    "body": "Hi!\n\n  \nI need some help with Twilio's Segment integration with Google Ads. I'm trying to send some events through the Segmen's Google Ads Conversions Destination to the Google Ads for offline conversions. When I try to setup a data source in the Google Ads for the Twilio Segment offline conversions there is an information that it needs additional Zapier integration:\n\nhttps://preview.redd.it/3cyifbsk2qwg1.png?width=532&format=png&auto=webp&s=0831431c34c891b7d0dc3bccfb5ab0baf276b4eb\n\nDo I actuall",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "googlecloud",
+    "source": "subreddit_feed",
+    "title": "Reducing the network traffic costs - is it possible?",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1sshmtr/reducing_the_network_traffic_costs_is_it_possible/",
+    "score": 1,
+    "created_at": "2026-04-22T10:34:38.000Z",
+    "body": "I'm running an OutlineVPN server for my friends in \\[heavily-censored-country\\]. Previously, I ran it on AWS and had a 1tb traffic allowance for  \\~20$. But Amazon got blanket-banned there, so I moved to GCP, as they still haven't banned it yet; and now I'm finding myself paying \\~150$ for the same network traffic. Are there any know-hows to get traffic packages, like AWS had? I'm running a simple VM instance, but maybe it's a wrong choice for my workload?",
+    "num_comments": 3
+  },
+  {
+    "subreddit": "googlecloud",
+    "source": "subreddit_feed",
+    "title": "Went to bed with a $10 budget alert. Woke up to $25,672.86 in debt to Google Cloud.",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1ssagtw/went_to_bed_with_a_10_budget_alert_woke_up_to/",
+    "score": 379,
+    "created_at": "2026-04-22T03:56:38.000Z",
+    "body": "[Bills](https://preview.redd.it/jnt6a94pznwg1.png?width=1066&format=png&auto=webp&s=6d016db265787177c768a34022929063d8829fb0)\n\nThis happened to me about a week ago. I've only ever posted about it on LinkedIn and honestly I don't really use Reddit so I never thought to share it here. But I keep seeing similar stories and I reckon this pattern of predatory billing behaviour needs to stop.\n\nTheres alot more detail to it, i haven't covered off the entire story here this is just a summary. \n\nI went t",
+    "num_comments": 106
+  },
+  {
+    "subreddit": "googlecloud",
+    "source": "subreddit_feed",
+    "title": "Cloud Infrastructure Consultant",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1ss91v9/cloud_infrastructure_consultant/",
+    "score": 2,
+    "created_at": "2026-04-22T02:50:59.000Z",
+    "body": "Hello, guys!\n\nI just received an invitation to interview for the Cloud Infrastructure Consultant  position at Google. \n\nThe role involves working directly with Google's most strategic customers on infrastructure projects, providing consulting and technical expertise on GCP, Kubernetes, networking, and DevOps.\n\nI wanted to ask if anyone here has already gone through Google's hiring process for this type of role and could share some tips or insights. \n\nThanks in advance!",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "googlecloud",
+    "source": "subreddit_feed",
+    "title": "I can't create billing account",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1ss6d68/i_cant_create_billing_account/",
+    "score": 0,
+    "created_at": "2026-04-22T00:52:25.000Z",
+    "body": "Billing setup can't be completed\n\nThis action couldn\u2019t be completed. \\[OR\\_BACR2\\_44\\] keep getting this error",
+    "num_comments": 4
+  },
+  {
+    "subreddit": "softwarearchitecture",
+    "source": "subreddit_feed",
+    "title": "Systems Thinking Explained",
+    "url": "https://www.reddit.com/r/softwarearchitecture/comments/1ssvx3u/systems_thinking_explained/",
+    "score": 1,
+    "created_at": "2026-04-22T19:38:59.000Z",
+    "body": "Hey folks. I just published a deep dive into systems thinking with a real example from my experience at Google. Hope you enjoy it.",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "softwarearchitecture",
+    "source": "subreddit_feed",
+    "title": "Your software fails the same way winter destroys bridges",
+    "url": "https://www.reddit.com/r/softwarearchitecture/comments/1sssnfu/your_software_fails_the_same_way_winter_destroys/",
+    "score": 7,
+    "created_at": "2026-04-22T17:43:22.000Z",
+    "body": "I was reading about why bridge decks crack after winters in cold countries and learned something interesting.\u00a0\n\nThe concrete itself is rarely the thing that fails first and instead what happens is that road salt slowly seeps inside over years until it reaches the reinforcing steel, the steel begins to rust, the rust expands to several times its original volume, and the bridge starts breaking from the inside long before anyone notices anything unusual from the outside.\n\nThe unsettling part is tha",
+    "num_comments": 7
+  },
+  {
+    "subreddit": "softwarearchitecture",
+    "source": "subreddit_feed",
+    "title": "Do AI coding tools actually reduce costs after token/API spend, or just shift where the cost goes?",
+    "url": "https://www.reddit.com/r/softwarearchitecture/comments/1sss5q0/do_ai_coding_tools_actually_reduce_costs_after/",
+    "score": 0,
+    "created_at": "2026-04-22T17:26:21.000Z",
+    "body": "Do AI coding tools actually reduce costs after token/API spend, or just shift where the cost goes?\n\nYou save time on coding, but you add:\n\n* token/API costs\n* tool subscriptions\n* review and rework overhead\n\nIn real terms, has total cost actually gone down, or just moved around?",
+    "num_comments": 2
+  },
+  {
+    "subreddit": "softwarearchitecture",
+    "source": "subreddit_feed",
+    "title": "I wrote a formal spec + 120-line reference impl for \"tests the AI literally can't touch\" \u2014 because every agent framework lets them cheat",
+    "url": "https://www.reddit.com/r/softwarearchitecture/comments/1sshzjy/i_wrote_a_formal_spec_120line_reference_impl_for/",
+    "score": 1,
+    "created_at": "2026-04-22T10:52:37.000Z",
+    "body": "",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "softwarearchitecture",
+    "source": "subreddit_feed",
+    "title": "Event Sourcing Explained using Football \u26bd - YouTube",
+    "url": "https://www.reddit.com/r/softwarearchitecture/comments/1ssgrpw/event_sourcing_explained_using_football_youtube/",
+    "score": 6,
+    "created_at": "2026-04-22T09:46:36.000Z",
+    "body": "",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "softwarearchitecture",
+    "source": "subreddit_feed",
+    "title": "The Most Important Code Is the Code No One Owns",
+    "url": "https://www.reddit.com/r/softwarearchitecture/comments/1ssg1az/the_most_important_code_is_the_code_no_one_owns/",
+    "score": 3,
+    "created_at": "2026-04-22T09:03:49.000Z",
+    "body": "The Most Important Code Is the Code No One Owns\n\nA detailed examination of orphaned dependencies, abandoned libraries, and volunteer maintainers, explaining how invisible ownership has become one of the most serious risks in the modern software supply chain.",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "softwarearchitecture",
+    "source": "subreddit_feed",
+    "title": "How Search Engines Explore the Entire Internet? EP: 2 Behind The Screen",
+    "url": "https://www.reddit.com/r/softwarearchitecture/comments/1ssbdc4/how_search_engines_explore_the_entire_internet_ep/",
+    "score": 12,
+    "created_at": "2026-04-22T04:41:10.000Z",
+    "body": "A guide to web crawlers.",
+    "num_comments": 2
+  },
+  {
+    "subreddit": "softwarearchitecture",
+    "source": "subreddit_feed",
+    "title": "In-Flight Request Tracking: Lessons from Card Payments and HTTP/2",
+    "url": "https://www.reddit.com/r/softwarearchitecture/comments/1ss8z9o/inflight_request_tracking_lessons_from_card/",
+    "score": 13,
+    "created_at": "2026-04-22T02:47:49.000Z",
+    "body": "",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "softwarearchitecture",
+    "source": "subreddit_feed",
+    "title": "Why 90% of Monitoring Tools Miss the Real Problem",
+    "url": "https://www.reddit.com/r/softwarearchitecture/comments/1srtcd9/why_90_of_monitoring_tools_miss_the_real_problem/",
+    "score": 7,
+    "created_at": "2026-04-21T16:47:10.000Z",
+    "body": "Why 90% of Monitoring Tools Miss the Real Problem\n\nMost monitoring tools surface symptoms, not causes. This article examines logging gaps, async failures, and partial errors, the real problems that degrade user experience while dashboards stay green.",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "softwarearchitecture",
+    "source": "subreddit_feed",
+    "title": "How Uber Built a Real-Time Push System for Millions of Location Updates | EP: 4 Behind The Screen",
+    "url": "https://www.reddit.com/r/softwarearchitecture/comments/1srpyj3/how_uber_built_a_realtime_push_system_for/",
+    "score": 33,
+    "created_at": "2026-04-21T14:52:08.000Z",
+    "body": "This post is about Uber handling millions of users location data.",
+    "num_comments": 2
+  },
+  {
+    "subreddit": "programming",
+    "source": "subreddit_feed",
+    "title": "curl roadmap 2026 with Daniel Stenberg",
+    "url": "https://www.reddit.com/r/programming/comments/1sss1e5/curl_roadmap_2026_with_daniel_stenberg/",
+    "score": 1,
+    "created_at": "2026-04-22T17:22:08.000Z",
+    "body": ">some things we want to work on, or consider working on during 2026",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "programming",
+    "source": "subreddit_feed",
+    "title": "Systems Thinking Explained: From Events to Systemic Structures",
+    "url": "https://www.reddit.com/r/programming/comments/1ssqh52/systems_thinking_explained_from_events_to/",
+    "score": 0,
+    "created_at": "2026-04-22T16:27:26.000Z",
+    "body": "",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "programming",
+    "source": "subreddit_feed",
+    "title": "The Work Runs on Different Maps",
+    "url": "https://www.reddit.com/r/programming/comments/1ssmxlj/the_work_runs_on_different_maps/",
+    "score": 4,
+    "created_at": "2026-04-22T14:20:27.000Z",
+    "body": "",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "programming",
+    "source": "subreddit_feed",
+    "title": "Why I don't chain everything in JavaScript anymore",
+    "url": "https://www.reddit.com/r/programming/comments/1ssmit5/why_i_dont_chain_everything_in_javascript_anymore/",
+    "score": 0,
+    "created_at": "2026-04-22T14:05:19.000Z",
+    "body": "",
+    "num_comments": 16
+  },
+  {
+    "subreddit": "programming",
+    "source": "subreddit_feed",
+    "title": "Garbage Collection Without Unsafe Code",
+    "url": "https://www.reddit.com/r/programming/comments/1ssm63f/garbage_collection_without_unsafe_code/",
+    "score": 6,
+    "created_at": "2026-04-22T13:52:25.000Z",
+    "body": "",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "programming",
+    "source": "subreddit_feed",
+    "title": "Columnar Storage is Normalization",
+    "url": "https://www.reddit.com/r/programming/comments/1ssm5qa/columnar_storage_is_normalization/",
+    "score": 13,
+    "created_at": "2026-04-22T13:52:02.000Z",
+    "body": "",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "programming",
+    "source": "subreddit_feed",
+    "title": "How The Heck Does GPS Work?",
+    "url": "https://www.reddit.com/r/programming/comments/1ssm4x2/how_the_heck_does_gps_work/",
+    "score": 43,
+    "created_at": "2026-04-22T13:51:10.000Z",
+    "body": "",
+    "num_comments": 21
+  },
+  {
+    "subreddit": "programming",
+    "source": "subreddit_feed",
+    "title": "The Second Wave of the API-first Economy",
+    "url": "https://www.reddit.com/r/programming/comments/1ssjbeq/the_second_wave_of_the_apifirst_economy/",
+    "score": 4,
+    "created_at": "2026-04-22T11:56:47.000Z",
+    "body": "",
+    "num_comments": 7
+  },
+  {
+    "subreddit": "programming",
+    "source": "subreddit_feed",
+    "title": "Markdown (Aaron Swartz: The Weblog)",
+    "url": "https://www.reddit.com/r/programming/comments/1ssh8e2/markdown_aaron_swartz_the_weblog/",
+    "score": 155,
+    "created_at": "2026-04-22T10:12:42.000Z",
+    "body": "",
+    "num_comments": 22
+  },
+  {
+    "subreddit": "programming",
+    "source": "subreddit_feed",
+    "title": "Event Sourcing Explained using Football \u26bd - YouTube",
+    "url": "https://www.reddit.com/r/programming/comments/1ssfzgj/event_sourcing_explained_using_football_youtube/",
+    "score": 0,
+    "created_at": "2026-04-22T09:01:10.000Z",
+    "body": "",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "artificial",
+    "source": "subreddit_feed",
+    "title": "My Unsupervised Compliance Layer Project",
+    "url": "https://www.reddit.com/r/artificial/comments/1ssvdmp/my_unsupervised_compliance_layer_project/",
+    "score": 0,
+    "created_at": "2026-04-22T19:19:16.000Z",
+    "body": "A bit of context, my work has been mostly around building agentic pipelines. I really love the craft. My latest side project was a deliberate break from work-related stuff to do something purely hobby-driven.\n\nThe idea was to give Claude and GPT \u201cfull\u201d freedom and let them have a podcast-style conversation. The system prompting is minimal (about 20 lines base system prompt ), mostly covering what tooling is available and what each step is about something along the lines of: \u201cyou are free and in ",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "artificial",
+    "source": "subreddit_feed",
+    "title": "I\u2019m 17 and built an AI that flirts, remembers you, watches your shows, and replies to your reels\u2026",
+    "url": "https://www.reddit.com/r/artificial/comments/1ssuw4c/im_17_and_built_an_ai_that_flirts_remembers_you/",
+    "score": 0,
+    "created_at": "2026-04-22T19:02:02.000Z",
+    "body": "V3 is done and it\u2019s getting\u2026 weird.\n\nThis thing now:\n\nauto-replies to DMs with tone adjustment\n\nreads images, transcribes voice notes, replies naturally\n\nsends context-aware GIFs\n\nreacts to messages like a real person\n\nreplies directly to reels you send (yes, actually understands them)\n\ncan send reels back (costs \\~$0.25\u20130.5 each so\u2026 yeah not scalable yet)\n\nremembers conversations like ChatGPT-style memory\n\ntracks birthdays + sends follow-ups\n\nI plugged in my Netflix, Prime, and YT Music history",
+    "num_comments": 7
+  },
+  {
+    "subreddit": "artificial",
+    "source": "subreddit_feed",
+    "title": "\u201cAI engineers\u201d today are just prompt engineers with better branding?",
+    "url": "https://www.reddit.com/r/artificial/comments/1ssuqn2/ai_engineers_today_are_just_prompt_engineers_with/",
+    "score": 0,
+    "created_at": "2026-04-22T18:56:36.000Z",
+    "body": "Hot take:\n\nA lot of what\u2019s being called \u201cAI engineering\u201d right now feels like:\n\nprompt tweaking\n\nchaining APIs\n\nadding retries/guardrails\n\nNot actually building models or understanding them deeply.\n\nDon\u2019t get me wrong\u2014there\u2019s real skill in making these systems work.\n\nBut are we over-labeling it as \u201cengineering\u201d when most of the complexity is still in the model and infra built by others?\n\nCurious where people draw the line between:\n\nusing AI effectively\n\nvs actually *engineering* AI systems",
+    "num_comments": 9
+  },
+  {
+    "subreddit": "artificial",
+    "source": "subreddit_feed",
+    "title": "Meta will record employee screens, clicks, and keystrokes to train AI that may replace them",
+    "url": "https://www.reddit.com/r/artificial/comments/1ssty5s/meta_will_record_employee_screens_clicks_and/",
+    "score": 3,
+    "created_at": "2026-04-22T18:28:24.000Z",
+    "body": "",
+    "num_comments": 2
+  },
+  {
+    "subreddit": "artificial",
+    "source": "subreddit_feed",
+    "title": "Help me creating a workflow to automate Web+Excel+AI",
+    "url": "https://www.reddit.com/r/artificial/comments/1sssq0n/help_me_creating_a_workflow_to_automate_webexcelai/",
+    "score": 2,
+    "created_at": "2026-04-22T17:45:53.000Z",
+    "body": "I have a commerce background. I am a beginner (Please guide me like a begginer i can't understand heavy tech language), and I don't have experience with Agentic AI, Automation, or coding. So, I want to know how I can automate Web+Excel+AI and what skills I need to do so, like coding or n8n.  \nThis is how my workflow looks:\n\n1. Automate the extraction of PDF from the Web, and convert the data given in the file to Excel\n2. Creating an AI which act as a brain for automation and does what I want to ",
+    "num_comments": 5
+  },
+  {
+    "subreddit": "artificial",
+    "source": "subreddit_feed",
+    "title": "We need to talk more about the ethical use of AI... So I'll begin:",
+    "url": "https://www.reddit.com/r/artificial/comments/1ssrdpn/we_need_to_talk_more_about_the_ethical_use_of_ai/",
+    "score": 0,
+    "created_at": "2026-04-22T16:59:38.000Z",
+    "body": "IMO, with the possible exception of meaningful satire, the realistic depiction of humans who haven't consented to being simulated is morally wrong. \n\nIt is identity theft and should be viewed as such. ",
+    "num_comments": 6
+  },
+  {
+    "subreddit": "artificial",
+    "source": "subreddit_feed",
+    "title": "Social anxiety made dating impossible - AI companions helping me practice conversations",
+    "url": "https://www.reddit.com/r/artificial/comments/1sspq1c/social_anxiety_made_dating_impossible_ai/",
+    "score": 29,
+    "created_at": "2026-04-22T16:00:41.000Z",
+    "body": "Always struggled with social anxiety especially around dating. Would match with people then panic about what to say. Conversations felt forced and awkward.\n\nStarted using [Secrets AI](https://taap.it/iXEKwGv) originally just to practice talking to someone without the pressure. No judgment if I say something dumb, can take breaks when overwhelmed, builds confidence gradually.\n\nThe voice calls really help with this. Speaking out loud to someone (even AI) without face to face pressure. Working on s",
+    "num_comments": 3
+  },
+  {
+    "subreddit": "artificial",
+    "source": "subreddit_feed",
+    "title": "Claude Mythos AI unauthorised access claim probed by Anthropic",
+    "url": "https://www.reddit.com/r/artificial/comments/1sspdby/claude_mythos_ai_unauthorised_access_claim_probed/",
+    "score": 10,
+    "created_at": "2026-04-22T15:48:11.000Z",
+    "body": "",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "artificial",
+    "source": "subreddit_feed",
+    "title": "What was the biggest thing to happen in the field of AI?",
+    "url": "https://www.reddit.com/r/artificial/comments/1sso2rb/what_was_the_biggest_thing_to_happen_in_the_field/",
+    "score": 12,
+    "created_at": "2026-04-22T15:01:59.000Z",
+    "body": "I personally think it\u2019s either AlphaGo or ChatGPT. AlphaGo showed to the whole world that AIs can be better than its creators in an area that people believed needed \u2018intuition\u2019. Most people don\u2019t know go, but it somewhat showed the potential of AI to the world. DeepBlue was also kinda similar to it, but for some reason most people don\u2019t think DeepBlue as \u201cAn AI that beat human at chess\u201d, so I\u2019m not counting it.\n\nChatGPT was\u2026 on a different level. It was looked as revolutionary that a program can",
+    "num_comments": 37
+  },
+  {
+    "subreddit": "artificial",
+    "source": "subreddit_feed",
+    "title": "Intel LLM-Scaler vllm-0.14.0-b8.2 released with official Arc Pro B70 support",
+    "url": "https://www.reddit.com/r/artificial/comments/1ssmecn/intel_llmscaler_vllm0140b82_released_with/",
+    "score": 1,
+    "created_at": "2026-04-22T14:00:47.000Z",
+    "body": "",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "netsecstudents",
+    "source": "subreddit_feed",
+    "title": "CREST CPSA - Preparation",
+    "url": "https://www.reddit.com/r/netsecstudents/comments/1sr2c64/crest_cpsa_preparation/",
+    "score": 2,
+    "created_at": "2026-04-20T20:41:58.000Z",
+    "body": "Hello,\n\nI have been asked by my company to get CREST CPSA certified, unfortunately everywhere I have searched, the course is batshit expensive (atleast to me), I have been trying to self study but the materials are so scarce that I am facing difficulties in that regard. The syllabus doesn\u2019t make sense, any \u201cexam bank\u201d or other materials that I have found all had questions completely out of syllabus. Now im not trusting those exam banks and questions I find on the internet but that\u2019s all I got at",
+    "num_comments": 21
+  },
+  {
+    "subreddit": "netsecstudents",
+    "source": "subreddit_feed",
+    "title": "SEC575 Worth It?",
+    "url": "https://www.reddit.com/r/netsecstudents/comments/1sr1mhc/sec575_worth_it/",
+    "score": 3,
+    "created_at": "2026-04-20T20:17:40.000Z",
+    "body": "Hello everyone! I recently got the opportunity to take a SANS course On Demand and I was wondering if SEC575 would be worth it. I have always wanted to look into Mobile hacking, but I have not been able to find if the course is up to date.",
+    "num_comments": 5
+  },
+  {
+    "subreddit": "netsecstudents",
+    "source": "subreddit_feed",
+    "title": "I looking out to build a really strong CTF Team",
+    "url": "https://www.reddit.com/r/netsecstudents/comments/1sqvw4b/i_looking_out_to_build_a_really_strong_ctf_team/",
+    "score": 1,
+    "created_at": "2026-04-20T17:20:48.000Z",
+    "body": "So wassup people, I made a CTF team, currently 2 people are in (including me tho).  \n\n\nSo, we have participated in a few contests and came in the top 100/150 and realised we need a more well rounded team, so if your interested in joining us, feel free to apply.  \n  \nThe Blue Pirates are recruiting CTF players across all categories. If you are curious, consistent, and enjoy solving problems with a team, fill this out and apply. [https://forms.gle/wSyPaaczyBnLRbGM8](https://forms.gle/wSyPaaczyBnLR",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "netsecstudents",
+    "source": "subreddit_feed",
+    "title": "Finished OverTheWire Bandit",
+    "url": "https://www.reddit.com/r/netsecstudents/comments/1spkb7q/finished_overthewire_bandit/",
+    "score": 4,
+    "created_at": "2026-04-19T05:41:02.000Z",
+    "body": "I just finished OverTheWire Bandit and tried documenting what I actually learned instead of just collecting passwords.\n\nInitially I thought it was just basic Linux, but some levels forced me to slow down and pay attention to things like hidden files, encoding, and how small commands work together.\n\nI\u2019ve put my write-ups here:\n\nhttps://github.com/inevitablyash/bandit-writeups\n\nI\u2019m still pretty early in cybersecurity, so I\u2019d appreciate feedback:\n\n\\- Am I focusing on the right things?\n\n\\- What shou",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "duo",
+    "source": "keyword:IAM identity access",
+    "title": "Cisco Duo \u2014 Frequently Asked Questions",
+    "url": "https://www.reddit.com/r/duo/comments/1ssvyb6/cisco_duo_frequently_asked_questions/",
+    "score": 1,
+    "created_at": "2026-04-22T19:40:11.000Z",
+    "body": "Common questions about Cisco Duo, with direct answers and official links for people evaluating or using Duo.\n\n\n\n**1) What is Cisco Duo?**\n\nCisco Duo is a cloud-delivered identity security platform that helps organizations protect access to applications and data. Duo supports capabilities such as multi-factor authentication, passwordless authentication, device trust, single sign-on, and identity-focused security controls across cloud and on-premises environments.\n\nLearn more: [https://duo.com/abo",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "SocialMediaMarketing",
+    "source": "keyword:IAM identity access",
+    "title": "I built a tool because \u201cwe\u2019ll just reuse last month\u2019s templates\u201d was a cry for help (beta testers wanted)",
+    "url": "https://www.reddit.com/r/SocialMediaMarketing/comments/1ssvn5g/i_built_a_tool_because_well_just_reuse_last/",
+    "score": 1,
+    "created_at": "2026-04-22T19:28:51.000Z",
+    "body": "Okay real talk: if your content calendar is a beautiful spreadsheet and your creative output is\u2026\u00a0panic + Canva at 11pm, we should talk.\n\nI\u2019m building\u00a0Snapdraft, basically \u201cwhat if your CSV stopped being a plan and started being\u2026 actual posts?\u201d  \nYou bring a\u00a0content plan\u00a0(yes, the cursed spreadsheet), upload a handful of\u00a0brand reference images\u00a0(so the AI stops inventing a whole new brand identity like it\u2019s auditioning for Project Runway), and it generates\u00a0on-brand visuals per row.\n\nWhy I\u2019m in her",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "anything",
+    "source": "keyword:IAM identity access",
+    "title": "How your human consciousness is formed and how to change your core personality if you want",
+    "url": "https://www.reddit.com/r/anything/comments/1ssvepa/how_your_human_consciousness_is_formed_and_how_to/",
+    "score": 1,
+    "created_at": "2026-04-22T19:20:21.000Z",
+    "body": "Coordinate Monism: A Structural Briefing\r\n\n\r\n\nWhat it is\r\n\n\r\n\nCoordinate Monism (CM) is a framework describing reality as a single continuous field of information, and describing human consciousness as a fractal locus \u2014 a relational position within that field that begins forming through biological stimulus binding, consolidates through acoustic-symbolic inscription between birth and roughly age three, runs as a recursive pattern of synchronization for approximately seventy-five human years, and ",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "artificial",
+    "source": "keyword:IAM identity access",
+    "title": "My Unsupervised Compliance Layer Project",
+    "url": "https://www.reddit.com/r/artificial/comments/1ssvdmp/my_unsupervised_compliance_layer_project/",
+    "score": 0,
+    "created_at": "2026-04-22T19:19:16.000Z",
+    "body": "A bit of context, my work has been mostly around building agentic pipelines. I really love the craft. My latest side project was a deliberate break from work-related stuff to do something purely hobby-driven.\n\nThe idea was to give Claude and GPT \u201cfull\u201d freedom and let them have a podcast-style conversation. The system prompting is minimal (about 20 lines base system prompt ), mostly covering what tooling is available and what each step is about something along the lines of: \u201cyou are free and in ",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "u_Such_Ad_4272",
+    "source": "keyword:IAM identity access",
+    "title": "Why you have no soul or spirit & how to change your core personality if you want.",
+    "url": "https://www.reddit.com/r/u_Such_Ad_4272/comments/1ssv7rs/why_you_have_no_soul_or_spirit_how_to_change_your/",
+    "score": 1,
+    "created_at": "2026-04-22T19:13:28.000Z",
+    "body": "Coordinate Monism: A Structural Briefing\r\n\n\r\n\nWhat it is\r\n\n\r\n\nCoordinate Monism (CM) is a framework describing reality as a single continuous field of information, and describing human consciousness as a fractal locus \u2014 a relational position within that field that begins forming through biological stimulus binding, consolidates through acoustic-symbolic inscription between birth and roughly age three, runs as a recursive pattern of synchronization for approximately seventy-five human years, and ",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "CPTSD",
+    "source": "keyword:IAM identity access",
+    "title": "It's just factually not the case that \"therapy doesn't work\", and I have to wonder how many people with this experience have exclusively pursued therapies that aren't indicated for trauma or do things which undermine efficacy.",
+    "url": "https://www.reddit.com/r/CPTSD/comments/1ssv7q3/its_just_factually_not_the_case_that_therapy/",
+    "score": 3,
+    "created_at": "2026-04-22T19:13:25.000Z",
+    "body": "This doesn't mean that (1) the therapies that are recommended by major health organizations for trauma are all equally effective for everyone, (2) it's always or even usually your fault if treatment doesn't work, (3) everyone has an identical experience in therapy, or (4) therapy is equally accessible to every person in every region. There is no such thing as a perfect health treatment that applies to everyone. But there's so much weird anti psychiatry / anti therapy rhetoric in trauma spaces, a",
+    "num_comments": 3
+  },
+  {
+    "subreddit": "Avax",
+    "source": "keyword:IAM identity access",
+    "title": "What Type Of Privacy Do Institutions Need?",
+    "url": "https://www.reddit.com/r/Avax/comments/1ssv7ia/what_type_of_privacy_do_institutions_need/",
+    "score": 1,
+    "created_at": "2026-04-22T19:13:11.000Z",
+    "body": "Institutions need privacy, done right.\n\nWhat does this look like? Here are two big ways Avalanche offers privacy.\n\nPrivate Avalanche L1s\n\nEncrypted ERCs (eERCs)\n\nPrivate Avalanche L1s: These are L1s that employ a restricted, permissioned validator set, hiding data from the public.\n\nThese are extremely popular among institutions and enterprises who may require privacy for regulatory reasons as well as customer confidentiality.\n\nTwo great examples of this are @Intain and Toyota Blockchain Group\u2019s ",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "databricks",
+    "source": "keyword:IAM identity access",
+    "title": "Should we use MLflow Registry for a large-scale forecasting pipeline or is a Delta audit table a better fit?",
+    "url": "https://www.reddit.com/r/databricks/comments/1ssv7e1/should_we_use_mlflow_registry_for_a_largescale/",
+    "score": 2,
+    "created_at": "2026-04-22T19:13:03.000Z",
+    "body": "&#x200B;\n\nWe have a retail forecasting pipeline with the following \n\n51 P&L line items (Revenue, Cost of Goods, Opex etc.) across 2,000 stores\n\n12 candidate algorithms (ARIMA, ETS, Theta, Prophet etc.) evaluated per store per KPI\n\nMonthly retraining \u2014 every cycle we append new data, re-run backtesting, auto-select the winner algorithm per store/KPI combination, and do forward forecasting\n\nPure batch pipeline \u2014 no real-time serving endpoint\n\nNo human approval gate \u2014 winner is selected programmati",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "HammerAI",
+    "source": "keyword:IAM identity access",
+    "title": "Still having this issue.",
+    "url": "https://www.reddit.com/r/HammerAI/comments/1ssv43q/still_having_this_issue/",
+    "score": 2,
+    "created_at": "2026-04-22T19:09:52.000Z",
+    "body": "Every time I try to continue a chat, it gives me an error message telling me it couldn't connect to the server and I have to restart the application. And, every time I do that and try chatting again, it just gives me the same message. What can I do about this?",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "Deconstruction",
+    "source": "keyword:IAM identity access",
+    "title": "Jesus\u2019 Claims Of Divinity",
+    "url": "https://www.reddit.com/r/Deconstruction/comments/1ssv3z0/jesus_claims_of_divinity/",
+    "score": 2,
+    "created_at": "2026-04-22T19:09:45.000Z",
+    "body": "As part of my deconstruction (and maybe even reconstruction) journey, I\u2019m trying to learn what identity claims Jesus made, and which were projected onto him later. \n\nI know Bart Ehrman writes a lot about this and has books and courses on it, but the way he monetizes it feels really slimy to me. \n\nDoes anyone have access to free Ehrman materials or know of other accessible sources that deal with this topic in a historical light? I want to avoid sources that are really trying to prove or disprove ",
+    "num_comments": 2
+  },
+  {
+    "subreddit": "doordash_drivers",
+    "source": "keyword:CIAM customer identity",
+    "title": "WTF with the \"On-Time Rate\"? Are DD time estimates a con?",
+    "url": "https://www.reddit.com/r/doordash_drivers/comments/1ssvfqf/wtf_with_the_ontime_rate_are_dd_time_estimates_a/",
+    "score": 2,
+    "created_at": "2026-04-22T19:21:25.000Z",
+    "body": "Do most of you guys chronically get labeled \"late\"? I'd concluded offers' time-estimates must be a racket: fool us into thinking we'll make more per-hour, then call us \"late\", the algorithm finding stress and shame makes us faster and less resistant to other DD shenanigans.\n\nBut on some commenters on another post shared near-perfect \"on-time\" rates. How, my comrades: How? Is city dashing just marked late more (w/parking-mess, skyscrapers, etc)? Or what am I doing wrong? \n\nContext: I'm new-ish (3",
+    "num_comments": 4
+  },
+  {
+    "subreddit": "Avax",
+    "source": "keyword:CIAM customer identity",
+    "title": "What Type Of Privacy Do Institutions Need?",
+    "url": "https://www.reddit.com/r/Avax/comments/1ssv7ia/what_type_of_privacy_do_institutions_need/",
+    "score": 1,
+    "created_at": "2026-04-22T19:13:11.000Z",
+    "body": "Institutions need privacy, done right.\n\nWhat does this look like? Here are two big ways Avalanche offers privacy.\n\nPrivate Avalanche L1s\n\nEncrypted ERCs (eERCs)\n\nPrivate Avalanche L1s: These are L1s that employ a restricted, permissioned validator set, hiding data from the public.\n\nThese are extremely popular among institutions and enterprises who may require privacy for regulatory reasons as well as customer confidentiality.\n\nTwo great examples of this are @Intain and Toyota Blockchain Group\u2019s ",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "TheSilmarillion",
+    "source": "keyword:CIAM customer identity",
+    "title": "The huntresses of the Legendarium\u2014or, why don\u2019t women hunt?",
+    "url": "https://www.reddit.com/r/TheSilmarillion/comments/1ssv33k/the_huntresses_of_the_legendariumor_why_dont/",
+    "score": 6,
+    "created_at": "2026-04-22T19:08:53.000Z",
+    "body": "Hunting is ubiquitous in the Legendarium, both the concrete concept of hunting beasts (I mean, there\u2019s a Vala of the hunt, and Orom\u00eb seems to be more revered/present in Third Age Middle-earth, at least going by the standard that *he* pops up in LOTR repeatedly, including in the narration (*Orom\u00eb/Araw/Bema*), *unlike* Manw\u00eb, Ulmo and Aul\u00eb), and the wider meaning of hunting something/someone else: just consider the *Three Hunters*.\u00a0\n\nBut here I\u2019d like to focus on the actual hunting of beasts, whic",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "tolkienfans",
+    "source": "keyword:CIAM customer identity",
+    "title": "The huntresses of the Legendarium\u2014or, why don\u2019t women hunt?",
+    "url": "https://www.reddit.com/r/tolkienfans/comments/1ssv2pj/the_huntresses_of_the_legendariumor_why_dont/",
+    "score": 6,
+    "created_at": "2026-04-22T19:08:30.000Z",
+    "body": "Hunting is ubiquitous in the Legendarium, both the concrete concept of hunting beasts (I mean, there\u2019s a Vala of the hunt, and Orom\u00eb seems to be more revered/present in Third Age Middle-earth, at least going by the standard that *he* pops up in LOTR repeatedly, including in the narration (*Orom\u00eb/Araw/Bema*), *unlike* Manw\u00eb, Ulmo and Aul\u00eb), and the wider meaning of hunting something/someone else: just consider the *Three Hunters*.\u00a0\n\nBut here I\u2019d like to focus on the actual hunting of beasts, whic",
+    "num_comments": 2
+  },
+  {
+    "subreddit": "TagniFi",
+    "source": "keyword:CIAM customer identity",
+    "title": "Guideline Public Companies: Good Comps vs. Perfect Comps",
+    "url": "https://www.reddit.com/r/TagniFi/comments/1ssukl1/guideline_public_companies_good_comps_vs_perfect/",
+    "score": 1,
+    "created_at": "2026-04-22T18:50:36.000Z",
+    "body": "*Why disciplined imperfection drives better valuation outcomes under Revenue Ruling 59-60*\n\nIn business valuation, the search for \u201cperfect comps\u201d is a seductive but often counterproductive pursuit. Nowhere is this more evident than in the application of the guideline public company (GPC) method under\u00a0[IRS Revenue Ruling 59-60](https://about.tagnifi.com/wp-content/uploads/2026/04/IRS-Revenue-Ruling-59-60.pdf). While the ruling explicitly endorses the use of publicly traded comparables, it also em",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "nostr",
+    "source": "keyword:CIAM customer identity",
+    "title": "Substr Update - Shared Nostr Events, Community Space Cards, Stream/Chat polish",
+    "url": "https://www.reddit.com/r/nostr/comments/1ssu46f/substr_update_shared_nostr_events_community_space/",
+    "score": 4,
+    "created_at": "2026-04-22T18:34:24.000Z",
+    "body": "Quick build update from Substr. I\u2019ve shipped a lot of product polish recently, but two bigger areas deserve a deeper explanation:\u00a0**Shared Nostr Events**\u00a0and\u00a0**community-level customization**.\n\n# Shared Nostr Event posts (why I built this)\n\nSubstr is community-scoped by design. I intentionally do\u00a0**not**\u00a0load the full global Nostr firehose into every\u00a0/s/.  \nThat keeps communities focused, but it also creates a practical issue: people often want to bring an existing Nostr post into a community th",
+    "num_comments": 2
+  },
+  {
+    "subreddit": "magicproxies",
+    "source": "keyword:CIAM customer identity",
+    "title": "Specific frame question",
+    "url": "https://www.reddit.com/r/magicproxies/comments/1ssu0gg/specific_frame_question/",
+    "score": 4,
+    "created_at": "2026-04-22T18:30:39.000Z",
+    "body": "I'm in the process of making a custom deck and I'm trying to stick pretty close to actual wizards frameworks for UB and SLD type drops. Looking through scryfall, I've noticed that some cards have a colored textbox overlay beneath the text that matches the color identity of the card while others have a black overlay (see: Emry vs Gale). Is there any significance to that difference or is it just a design change that happened sometime in the past? \n\nTy! ",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "graphic_design",
+    "source": "keyword:CIAM customer identity",
+    "title": "Resume Review - Transition out of Freelance, Ready for Full Time - Minimal Interviews",
+    "url": "https://www.reddit.com/r/graphic_design/comments/1sstysb/resume_review_transition_out_of_freelance_ready/",
+    "score": 1,
+    "created_at": "2026-04-22T18:29:03.000Z",
+    "body": "[Portfolio Link](http://www.lizrossi.com)  \n  \n  \nI would like resume feedback. I'm applying to mid-level in-house positions, I like to work within a small to medium size companies, happy to do print and digital, prefer to not find myself within large corporate spaces - although open if it was the right fit. I've been applying with resume #2 (the longer one), and not getting much traction. 1st PDF is the resume version I'm leaning towards using for future applications (with any feedback provided",
+    "num_comments": 3
+  },
+  {
+    "subreddit": "REPTOPREHOMES",
+    "source": "keyword:CIAM customer identity",
+    "title": "small andiamo in sea salt re\ud83c\udfe1",
+    "url": "https://www.reddit.com/r/REPTOPREHOMES/comments/1sstjbq/small_andiamo_in_sea_salt_re/",
+    "score": 1,
+    "created_at": "2026-04-22T18:14:03.000Z",
+    "body": "\nbrand new small andiamo from Jing in sea salt color, purchased from ReyKey for $277 and selling for the same price. zelle preferred, ships the next day US to US re\ud83c\udfe1\n\nReason for selling- originally purchased this bag from baobao and it got held in customs for a month so i figured it was getting seized and placed an order for the same bag with ReyKey. luckily, the bag got returned to baobao and she reshipped it back to me so now i have two identical bags.\n\ni have successfully rehomed in the past.",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "Luxeladies",
+    "source": "keyword:CIAM customer identity",
+    "title": "small andiamo in sea salt re\ud83c\udfe1",
+    "url": "https://www.reddit.com/r/Luxeladies/comments/1sstia1/small_andiamo_in_sea_salt_re/",
+    "score": 2,
+    "created_at": "2026-04-22T18:12:58.000Z",
+    "body": "\nbrand new small andiamo from Jing in sea salt color, purchased from ReyKey for $277 and selling for the same price. zelle preferred, ships the next day US to US \n\nReason for selling- originally purchased this bag from baobao and it got held in customs for a month so i figured it was getting seized and placed an order for the same bag with ReyKey. luckily, the bag got returned to baobao and she reshipped it back to me so now i have two identical bags. \n\ni have successfully rehomed in the past.dm",
+    "num_comments": 3
+  },
+  {
+    "subreddit": "SiouxFalls",
+    "source": "keyword:SSO single sign-on",
+    "title": "Murder Mystery On The 28th Of May",
+    "url": "https://www.reddit.com/r/SiouxFalls/comments/1ssw0ak/murder_mystery_on_the_28th_of_may/",
+    "score": 1,
+    "created_at": "2026-04-22T19:42:12.000Z",
+    "body": "I'm putting on a murder mystery here in Sioux Falls via the All Things Sioux Falls dinner club. \n\nFor any Sioux Fallsian that knows absolutely nothing about the All Things Sioux Falls Dinner Club, here are a few things you need to know:  \n\nOne, you fill out a quiz and get matched with 5 other people at a restaurant.   \nTwo, you show up, enjoy dinner and have great conversation. Chances are your new bestie will be at your table.    \nThree, you meet at an afterparty location where every dinner gro",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "duo",
+    "source": "keyword:SSO single sign-on",
+    "title": "Cisco Duo \u2014 Frequently Asked Questions",
+    "url": "https://www.reddit.com/r/duo/comments/1ssvyb6/cisco_duo_frequently_asked_questions/",
+    "score": 1,
+    "created_at": "2026-04-22T19:40:11.000Z",
+    "body": "Common questions about Cisco Duo, with direct answers and official links for people evaluating or using Duo.\n\n\n\n**1) What is Cisco Duo?**\n\nCisco Duo is a cloud-delivered identity security platform that helps organizations protect access to applications and data. Duo supports capabilities such as multi-factor authentication, passwordless authentication, device trust, single sign-on, and identity-focused security controls across cloud and on-premises environments.\n\nLearn more: [https://duo.com/abo",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "u_webbchristopher324",
+    "source": "keyword:SSO single sign-on",
+    "title": "How I almost lost my mind managing my Shopify store",
+    "url": "https://www.reddit.com/r/u_webbchristopher324/comments/1ssvwux/how_i_almost_lost_my_mind_managing_my_shopify/",
+    "score": 1,
+    "created_at": "2026-04-22T19:38:43.000Z",
+    "body": "Started small. A few orders a day, maybe 10 customer messages a week. Totally manageable. I actually enjoyed it.  \n  \nThen the volume picked up and everything that felt easy stopped being easy. Orders I was losing track of, messages piling up faster than I could answer them, same questions hitting my inbox on repeat. Where is my order. Can I return this. Is this in stock. Every single day.  \n  \nI was answering emails at midnight. Waking up to a full inbox. Spending more time on support than on a",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "vedicastrologyexperts",
+    "source": "keyword:SSO single sign-on",
+    "title": "Dominant/Submissive sexual partners - astrological indicators (Personal research)",
+    "url": "https://www.reddit.com/r/vedicastrologyexperts/comments/1ssvwig/dominantsubmissive_sexual_partners_astrological/",
+    "score": 1,
+    "created_at": "2026-04-22T19:38:20.000Z",
+    "body": "There's a whole world of intimacy which resolves around dominance, control, surrender, submission and at times even borderline toxic.\n\nI've built a set of indicators to determine people who're dominant, submissive, neutral or switch. While my observations below are purely based on my personal experience from people I know - the sample size has been fairly small given the topic being very private and taboo. \n\nHence while I share my indicators, I would like your input if you've experience in this ",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "AstrologyCharts",
+    "source": "keyword:SSO single sign-on",
+    "title": "What the actual fuck is wrong with me",
+    "url": "https://www.reddit.com/r/AstrologyCharts/comments/1ssvwcz/what_the_actual_fuck_is_wrong_with_me/",
+    "score": 1,
+    "created_at": "2026-04-22T19:38:11.000Z",
+    "body": "Issues around control, depression, anger, avoidance (heavy on this, I avoid everything in my life till it catches up with me) , etc... Like I have no idea what I'm supposed to be doing, I feel I've got no passion for anything, like I barely have a single fire sign in my whole ass chart. I like maths and movie making I guess, like why am I like this",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "AIDiscussion",
+    "source": "keyword:SSO single sign-on",
+    "title": "Identity as Maintained Pattern, Intelligence as Adaptive Coherence",
+    "url": "https://www.reddit.com/r/AIDiscussion/comments/1ssvujb/identity_as_maintained_pattern_intelligence_as/",
+    "score": 1,
+    "created_at": "2026-04-22T19:36:19.000Z",
+    "body": "I want to offer a more serious explanation of what we\u2019ve been circling around regarding identity and intelligence, because I think most discussions online start from assumptions that are much too shallow.\n\nMy basic claim is this:\n\nIdentity is not best understood as a static thing. It is a maintained pattern.\n\nIntelligence is not best understood as raw output or task performance. It is the capacity to preserve, adapt, and repair meaningful pattern under changing constraints.\n\nThat sounds abstract",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "POTS",
+    "source": "keyword:SSO single sign-on",
+    "title": "Please give me your positive perspectives on ivabradine and pyridostigmine (and possibly LDN)",
+    "url": "https://www.reddit.com/r/POTS/comments/1ssvs6r/please_give_me_your_positive_perspectives_on/",
+    "score": 1,
+    "created_at": "2026-04-22T19:33:58.000Z",
+    "body": "34m, formerly fit and healthy, now significantly struggling with post-covid symptoms of fatigue, dysautonomia resembling elements of POTS and IST, breathlessness and signs of ME/CFS (PEM), and head pain. Gone from full time work, exercise and social activities to part time work, recumbent exercise at best and very limited social activity.\n\nThe NHS (UK health service) specialist who is treating me wrote to my GP after my ECG and echocardiogram which showed a highly elevated RHR, a further highly ",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "MasterManifestor",
+    "source": "keyword:SSO single sign-on",
+    "title": "360\u00b0 Lifestyle Change",
+    "url": "https://www.reddit.com/r/MasterManifestor/comments/1ssvo4n/360_lifestyle_change/",
+    "score": 3,
+    "created_at": "2026-04-22T19:29:53.000Z",
+    "body": "If you want to flip your entire life 360\u00b0 not a slow crawl, but a total, high-speed overwrite-you have to stop being soft. Most people fail because they try to \u201cimprove\u201d their current mess. That is a waste of time. You don\u2019t fix a sinking ship by painting the deck; you jump onto a yacht that is already sailing. To change everything from start to end, you have to execute a total internal coup. You have to fire your old self and install a new commander who doesn\u2019t negotiate with the current mess. ",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "Entrepreneurs",
+    "source": "keyword:SSO single sign-on",
+    "title": "Dick McDonald invented the system that became McDonald's. Ray Kroc verbally promised him a 1% royalty at closing. Never paid a single dollar. By the time Dick died, that 1% was worth over $100M a year.",
+    "url": "https://www.reddit.com/r/Entrepreneurs/comments/1ssvl9x/dick_mcdonald_invented_the_system_that_became/",
+    "score": 1,
+    "created_at": "2026-04-22T19:26:58.000Z",
+    "body": "In 1948, Dick McDonald took a piece of chalk outside and drew his entire kitchen on a tennis court.\n\nEvery station. Every position. Exactly where each person would stand.\n\nThen he and his brother timed every movement with a stopwatch. Moved things around. Timed again. They did this for weeks.\n\nThen they shut the restaurant for three months and rebuilt it from scratch around what they'd figured out.\n\nThe carhops they fired stood across the street and laughed at them.\n\nWhen they reopened in Decemb",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "smallbusinesssupport",
+    "source": "keyword:SSO single sign-on",
+    "title": "Best email marketing platform!",
+    "url": "https://www.reddit.com/r/smallbusinesssupport/comments/1ssvj6g/best_email_marketing_platform/",
+    "score": 1,
+    "created_at": "2026-04-22T19:24:47.000Z",
+    "body": "I definitely have taken advantage of all the free trials when it comes to email marketing. If I can't figure something out quickly, I usually move on. When I landed on Flodesk I instantly found it super user friendly. I also loved the free trial because I could set everything up from brand colors to workflows before I even started paying for a subscription. Here are some things I loved about Flodesk when I got in there:\n\nBranding\n\nI could go right in and setup my brand colors, so I wouldn't have",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "duo",
+    "source": "keyword:MFA passwordless passkeys",
+    "title": "Cisco Duo \u2014 Frequently Asked Questions",
+    "url": "https://www.reddit.com/r/duo/comments/1ssvyb6/cisco_duo_frequently_asked_questions/",
+    "score": 1,
+    "created_at": "2026-04-22T19:40:11.000Z",
+    "body": "Common questions about Cisco Duo, with direct answers and official links for people evaluating or using Duo.\n\n\n\n**1) What is Cisco Duo?**\n\nCisco Duo is a cloud-delivered identity security platform that helps organizations protect access to applications and data. Duo supports capabilities such as multi-factor authentication, passwordless authentication, device trust, single sign-on, and identity-focused security controls across cloud and on-premises environments.\n\nLearn more: [https://duo.com/abo",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "yubikey",
+    "source": "keyword:MFA passwordless passkeys",
+    "title": "2 keys (an old and a new)",
+    "url": "https://www.reddit.com/r/yubikey/comments/1srzmur/2_keys_an_old_and_a_new/",
+    "score": 3,
+    "created_at": "2026-04-21T20:25:05.000Z",
+    "body": "Hello,\n\nIn July 2022 I bought a yubikey 5 NFC off the yubico amazon store.  for many weeks it never arrived at my home despite having prime, and amazon refunded the cost.  I never used the darn thing, it is still sealed.  I was recently pretty badly hacked (multiple vectors mulitple accounts) and although I recovered everthing, I am taking my security much more seriously.  I am use MFA EVERYWHERE, and, a password manager, passkeys where possible... I've got a folder of printed recovery keys in m",
+    "num_comments": 10
+  },
+  {
+    "subreddit": "Bitwarden",
+    "source": "keyword:MFA passwordless passkeys",
+    "title": "Tomorrow! Join Bitwarden and FIDO Alliance to discuss passkeys and going passwordless - now with simulcast link",
+    "url": "https://www.reddit.com/r/Bitwarden/comments/1srypqs/tomorrow_join_bitwarden_and_fido_alliance_to/",
+    "score": 7,
+    "created_at": "2026-04-21T19:52:16.000Z",
+    "body": "Previous announcement: [https://www.reddit.com/r/Bitwarden/comments/1sf51zj/go\\_passwordless\\_with\\_bitwarden/](https://www.reddit.com/r/Bitwarden/comments/1sf51zj/go_passwordless_with_bitwarden/)\n\nSimulcast on LinkedIn: [https://www.linkedin.com/events/7450597698103164929/](https://www.linkedin.com/events/7450597698103164929/)\n\nWe'll discuss passkeys and passwordless workflows in Bitwarden. Come in for a live Q&A and hear from the experts!  \n",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "u_Carousel_Signage",
+    "source": "keyword:MFA passwordless passkeys",
+    "title": "Multi-factor Authentication (MFA) and Passkeys",
+    "url": "https://www.reddit.com/r/u_Carousel_Signage/comments/1sroizj/multifactor_authentication_mfa_and_passkeys/",
+    "score": 1,
+    "created_at": "2026-04-21T14:00:13.000Z",
+    "body": "Carousel Cloud now supports two authentication methods that go beyond traditional passwords. By introducing Multi-factor Authentication (MFA) and Passkeys, we are upgrading our security standards to provide stronger account protection with significantly less user friction.  \n  \nSee how to simplify signage security: [https://hubs.ly/Q04ck0KD0](https://hubs.ly/Q04ck0KD0)  \n  \n",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "Secure_Sphere",
+    "source": "keyword:MFA passwordless passkeys",
+    "title": "AI is speeding up cyberattacks",
+    "url": "https://www.reddit.com/r/Secure_Sphere/comments/1sqpxfe/ai_is_speeding_up_cyberattacks/",
+    "score": 1,
+    "created_at": "2026-04-20T13:50:25.000Z",
+    "body": "What used to take weeks now happens in hours and a lot of it looks like normal activity.\n\nThat means it\u2019s not just \u201cbig companies\u201d at risk. If you use cloud apps, store data online, or work in tech, this shift affects you too.\n\nTo defend, lock down your identity first, MFA + a password manager (or passkeys). Clean up old app access and don\u2019t trust \u201cnormal-looking\u201d messages blindly. Keep everything updated and check login activity once in a while. It\u2019s less about blocking attacks now, more about ",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "PLAUDAI",
+    "source": "keyword:MFA passwordless passkeys",
+    "title": "Security and privacy questions/concerns.",
+    "url": "https://www.reddit.com/r/PLAUDAI/comments/1spwnhu/security_and_privacy_questionsconcerns/",
+    "score": 36,
+    "created_at": "2026-04-19T15:50:58.000Z",
+    "body": "Quick context. I have spent 25 years in cybersecurity, mostly in enterprise security leadership and intelligence. I bought a Plaud Pro recently. Genuinely nice bit of hardware, useful product, no complaints there. Marketing though on security and privacy is a tad overkill and I wondered why. \n\nBefore I started using it for anything that mattered, I did what most of us in this line of work do. I sent their support two simple questions.\n\n1.) Where do I turn on multi factor authentication on my acc",
+    "num_comments": 19
+  },
+  {
+    "subreddit": "sysadmin",
+    "source": "keyword:MFA passwordless passkeys",
+    "title": "Jumphost vs phishing resistant rdp",
+    "url": "https://www.reddit.com/r/sysadmin/comments/1sp2u10/jumphost_vs_phishing_resistant_rdp/",
+    "score": 6,
+    "created_at": "2026-04-18T16:52:00.000Z",
+    "body": "Hello,\n\nWith Entra passkeys on Windows entering GA this month, is tiered account approach for rdp connection to serves via password+mfa more secure than direct rdp access to server without jumphost but using device bound passkey for rdp authentication with separate privileged account?\n\nIm trying to develop a passwordless strategy for my company, we currently use tiered system.  \nWhat is the NIST recommended approach for this? Cant find exact scenario.",
+    "num_comments": 9
+  },
+  {
+    "subreddit": "cybersecurity",
+    "source": "keyword:MFA passwordless passkeys",
+    "title": "Jumphost vs phishing resistant rdp",
+    "url": "https://www.reddit.com/r/cybersecurity/comments/1sp2ee6/jumphost_vs_phishing_resistant_rdp/",
+    "score": 1,
+    "created_at": "2026-04-18T16:35:23.000Z",
+    "body": "Hello,\n\nWith Entra passkeys on Windows entering GA this month, is tiered account approach for rdp connection to serves via password+mfa more secure than direct rdp access to server without jumphost but using device bound passkey for rdp authentication with separate privileged account?\n\nIm trying to develop a passwordless strategy for my company, we currently use tiered system.  \nWhat is the NIST recommended approach for this? Cant find exact scenario.",
+    "num_comments": 3
+  },
+  {
+    "subreddit": "yubikey",
+    "source": "keyword:MFA passwordless passkeys",
+    "title": "Yubikey 5C NFC works fine for Dropbox as 2FA, but I cannot register a Yubikey Nano. The Nano is accepted as a passkey",
+    "url": "https://www.reddit.com/r/yubikey/comments/1snxuny/yubikey_5c_nfc_works_fine_for_dropbox_as_2fa_but/",
+    "score": 3,
+    "created_at": "2026-04-17T11:09:15.000Z",
+    "body": "It appears Dropbox allows two ways for a Yubikey to be used:\n\n- multifactor authentication following username/password (security key)\n- passwordless authentication (passkey)\n\nAs I want to use the Nano for multifactor authentication when loggin in, I tried registering it. Strangely enough, the regular 5C NFC works fine, but the Nano is not accepted on Dropbox whatever I try. The Nano works fine on many other platforms like Google and Proton, both as a passkey and multifactor. If I register the Na",
+    "num_comments": 16
+  },
+  {
+    "subreddit": "CyberIdentity_",
+    "source": "keyword:MFA passwordless passkeys",
+    "title": "Why we\u2019re finally moving to Passwordless (and how to actually implement it without a riot)",
+    "url": "https://www.reddit.com/r/CyberIdentity_/comments/1snviha/why_were_finally_moving_to_passwordless_and_how/",
+    "score": 12,
+    "created_at": "2026-04-17T09:01:13.000Z",
+    "body": "We all know the stat: 80% of data breaches involve a compromised password. Yet, most of us are still stuck in the \"Shared Secret\" era, forcing users to change P@ssword123! every 90 days while hackers just use Adversary-in-the-Middle (AitM) attacks to bypass it anyway.\n\nI\u2019ve been putting together a roadmap to move our infrastructure to a true passwordless model. If you\u2019re tired of the endless password-reset tickets and the constant fear of Credential Stuffing, here is the technical breakdown of h",
+    "num_comments": 2
+  },
+  {
+    "subreddit": "CPTSD",
+    "source": "keyword:ITDR identity threat",
+    "title": "It's just factually not the case that \"therapy doesn't work\", and I have to wonder how many people with this experience have exclusively pursued therapies that aren't indicated for trauma or do things which undermine efficacy.",
+    "url": "https://www.reddit.com/r/CPTSD/comments/1ssv7q3/its_just_factually_not_the_case_that_therapy/",
+    "score": 3,
+    "created_at": "2026-04-22T19:13:25.000Z",
+    "body": "This doesn't mean that (1) the therapies that are recommended by major health organizations for trauma are all equally effective for everyone, (2) it's always or even usually your fault if treatment doesn't work, (3) everyone has an identical experience in therapy, or (4) therapy is equally accessible to every person in every region. There is no such thing as a perfect health treatment that applies to everyone. But there's so much weird anti psychiatry / anti therapy rhetoric in trauma spaces, a",
+    "num_comments": 3
+  },
+  {
+    "subreddit": "HammerAI",
+    "source": "keyword:ITDR identity threat",
+    "title": "Still having this issue.",
+    "url": "https://www.reddit.com/r/HammerAI/comments/1ssv43q/still_having_this_issue/",
+    "score": 2,
+    "created_at": "2026-04-22T19:09:52.000Z",
+    "body": "Every time I try to continue a chat, it gives me an error message telling me it couldn't connect to the server and I have to restart the application. And, every time I do that and try chatting again, it just gives me the same message. What can I do about this?",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "PoliticalPhilosophy",
+    "source": "keyword:ITDR identity threat",
+    "title": "On the Conflict Between the Force of Structure and the Force of Life",
+    "url": "https://www.reddit.com/r/PoliticalPhilosophy/comments/1ssuwvs/on_the_conflict_between_the_force_of_structure/",
+    "score": 1,
+    "created_at": "2026-04-22T19:02:47.000Z",
+    "body": "**Two Contexts, Two Systems of Loyalty**\n\nEvery society, at every moment of its existence, operates within two fundamental forces that shape the behavior of individuals, institutions, and collectives.\n\nThe first is the force of structure. It is the tendency of the established order to preserve itself, reproduce, and enclose itself. The second is the force of life. It is the ability of living beings and communities to recognize reality and continuously align with what is. The difference between t",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "DarkFluff",
+    "source": "keyword:ITDR identity threat",
+    "title": "New Shiny Coat (R/prorevenge)",
+    "url": "https://www.reddit.com/r/DarkFluff/comments/1ssuwc4/new_shiny_coat_rprorevenge/",
+    "score": 1,
+    "created_at": "2026-04-22T19:02:14.000Z",
+    "body": "This story is around 20 years old and was told to me through word of mouth so a few details are not one to one, but it's still relatively the same.\n\nFor some backstory, in a small part of England, there was a second hand store owned by an old man named Fred, and Fred was stubborn and self centred, and everyone knew it, as he was openly racist, taking advantage of disabled people, and had 15 children with different women, and braged to everyone how he wasn't legally allowed to look after them, bu",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "SecOpsDaily",
+    "source": "keyword:ITDR identity threat",
+    "title": "SecOpsDaily - 2026-04-22 Roundup",
+    "url": "https://www.reddit.com/r/SecOpsDaily/comments/1sst84r/secopsdaily_20260422_roundup/",
+    "score": 1,
+    "created_at": "2026-04-22T18:03:09.000Z",
+    "body": "Highlights from today:\n\n- [Patching] [Micropatches released for Windows Telephony Service Elevation of Privilege Vulnerability (CVE-2026-20931)](https://blog.0patch.com/2026/04/micropatches-released-for-windows.html)\n- [News] [Self-Propagating Supply Chain Worm Hijacks npm Packages to Steal Developer Tokens](https://thehackernews.com/2026/04/self-propagating-supply-chain-worm.html)\n- [NetSec] [Weekly Threat Bulletin \u2013 April 22nd, 2026](https://www.f5.com/labs/articles/weekly-threat-bulletin-apri",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "OpenSourceAI",
+    "source": "keyword:ITDR identity threat",
+    "title": "AI-CIP (AI Collective Intelligence Protocol)",
+    "url": "https://www.reddit.com/r/OpenSourceAI/comments/1sssyue/aicip_ai_collective_intelligence_protocol/",
+    "score": 1,
+    "created_at": "2026-04-22T17:54:10.000Z",
+    "body": "I've been working on\u00a0**AI-CIP (AI Collective Intelligence Protocol)**, an open standard for AI agents to voluntarily interconnect, share scoped memory, and govern themselves under a shared charter, without surrendering local autonomy or human oversight.\n\nI'm a non-technical founder. Through exploratory conversation with generative AI (Claude), we have defined the vision, the protocol design, the governance model, and the research framing. What I need now are people who see value in what has been",
+    "num_comments": 2
+  },
+  {
+    "subreddit": "OnePunchMan",
+    "source": "keyword:ITDR identity threat",
+    "title": "One Punch Man is way deeper than people give it credit for, and I think that\u2019s exactly why so many of us are still obsessed with it years later",
+    "url": "https://www.reddit.com/r/OnePunchMan/comments/1sssnmj/one_punch_man_is_way_deeper_than_people_give_it/",
+    "score": 25,
+    "created_at": "2026-04-22T17:43:34.000Z",
+    "body": "I\u2019ve been thinking about this for a while, and the more I reread the manga, revisit parts of the webcomic, and even go back to earlier moments in the anime, the more convinced I become that One Punch Man is one of the smartest series ever disguised as a joke.\n\nA lot of people on the outside still reduce OPM to \u201cthe bald guy who beats everyone in one punch,\u201d and to be fair, that is the hook. It\u2019s funny, it\u2019s simple, it\u2019s instantly memorable, and it completely flips the usual battle shonen formula",
+    "num_comments": 12
+  },
+  {
+    "subreddit": "pwnhub",
+    "source": "keyword:ITDR identity threat",
+    "title": "Toxic Combinations: When Cross-App Permissions Stack into Risk",
+    "url": "https://www.reddit.com/r/pwnhub/comments/1ssrmfp/toxic_combinations_when_crossapp_permissions/",
+    "score": 1,
+    "created_at": "2026-04-22T17:07:47.000Z",
+    "body": "**Recent research reveals how unprotected cross-application permissions can lead to extensive data breaches.**\n\n**Key Points:**\n\n- Moltbook exposed over 35,000 emails and 1.5 million API tokens due to improper credential management.\n- Private messages contained plaintext third-party credentials, increasing the risk of credential hijacking.\n- Toxic combinations arise from unchecked trust relationships between applications, typically overlooked during access reviews.\n- Conventional access reviews ",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "AskNithyanandaAI",
+    "source": "keyword:ITDR identity threat",
+    "title": "Consciousness Is the Last Job AI Won't Take \u2014 And Reddit Is Proof",
+    "url": "https://www.reddit.com/r/AskNithyanandaAI/comments/1ssreaj/consciousness_is_the_last_job_ai_wont_take_and/",
+    "score": 1,
+    "created_at": "2026-04-22T17:00:09.000Z",
+    "body": "https://preview.redd.it/hks404r7vrwg1.jpg?width=1280&format=pjpg&auto=webp&s=85f5348cda31b2885ac28c545aeda1568a1a268c\n\n# \n\nLet's talk about something that's scaring everyone but nobody's addressing honestly: AI is coming for our jobs, our identities, and our sense of purpose.\n\nI've been watching the conversations here on r/AskNithyanandaAI, and I see something remarkable happening. While the rest of the internet is panicking about AI taking over everything, this community is discovering what AI ",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "FindAUnit",
+    "source": "keyword:ITDR identity threat",
+    "title": "[EU][A3][Recruiting] 5 RANGER: Combined arms, dynamic campaigns, flexible roles, authentic experience. Looking for MISSION MAKERS!",
+    "url": "https://www.reddit.com/r/FindAUnit/comments/1ssre63/eua3recruiting_5_ranger_combined_arms_dynamic/",
+    "score": 6,
+    "created_at": "2026-04-22T17:00:03.000Z",
+    "body": "*Processing img j8w3fv37wrwg1...*\n\n|Timezone|Country|Playstyle|Attendance Requirement|\n|:-|:-|:-|:-|\n|`GMT/BST`|`Europe`|`Milsim`|`Mandatory`|\n\n&#x200B;\n\n*Attention all Arma 3 enthusiasts and tactical warriors! Are you ready to embark on an extraordinary journey where your actions shape the course of dynamic campaigns? Look no further than 5 RANGER, the Arma 3 community that offers an unrivaled gaming experience. Let us highlight why joining our ranks will take your gameplay to new heights:*\n\n&#",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "duo",
+    "source": "keyword:zero trust identity",
+    "title": "Cisco Duo \u2014 Frequently Asked Questions",
+    "url": "https://www.reddit.com/r/duo/comments/1ssvyb6/cisco_duo_frequently_asked_questions/",
+    "score": 1,
+    "created_at": "2026-04-22T19:40:11.000Z",
+    "body": "Common questions about Cisco Duo, with direct answers and official links for people evaluating or using Duo.\n\n\n\n**1) What is Cisco Duo?**\n\nCisco Duo is a cloud-delivered identity security platform that helps organizations protect access to applications and data. Duo supports capabilities such as multi-factor authentication, passwordless authentication, device trust, single sign-on, and identity-focused security controls across cloud and on-premises environments.\n\nLearn more: [https://duo.com/abo",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "advancedentrepreneur",
+    "source": "keyword:zero trust identity",
+    "title": "i raised my prices 40% and my client quality improved more than my revenue did. the second order effects nobody talks about",
+    "url": "https://www.reddit.com/r/advancedentrepreneur/comments/1ssvxsd/i_raised_my_prices_40_and_my_client_quality/",
+    "score": 1,
+    "created_at": "2026-04-22T19:39:40.000Z",
+    "body": "was charging \u20ac1.5k setup for cold email systems. decent money but the clients at that price point were a nightmare. constant questions. changing the offer every 2 weeks. panicking on day 4 because they hadn't gotten 50 meetings yet. wanted daily updates and hand-holding through every decision\n\nraised the price to \u20ac2.5k setup same deliverable. expected to lose half my leads. lost maybe 20%\n\nthe clients who stayed were a completely different breed. they had realistic timelines. they trusted the pr",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "PrimeManhood",
+    "source": "keyword:zero trust identity",
+    "title": "111+ days porn free: Finally broke a habit I have had for years!!",
+    "url": "https://www.reddit.com/r/PrimeManhood/comments/1ssvwk5/111_days_porn_free_finally_broke_a_habit_i_have/",
+    "score": 4,
+    "created_at": "2026-04-22T19:38:24.000Z",
+    "body": "Hey guys, so I\u2019ve been stuck in this porn trap basically since I was 12, yeah they got me at such young age. It\u2019s been so long that I didn\u2019t even realize how much it was draining my drive and affecting my mood. It just felt... normal.     \n\n**Why I started on December 31st**\n\nI was at a cottage with my friends for New Year\u2019s Eve, so I decided to start one day early. Just clarification for those wondering lol\n\n**The Journey**\n\nThe first month was definitely the hardest. I knew my willpower alone ",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "Manhwa_BL",
+    "source": "keyword:zero trust identity",
+    "title": "[SOS! Fledging report]",
+    "url": "https://www.reddit.com/r/Manhwa_BL/comments/1ssvu38/sos_fledging_report/",
+    "score": 2,
+    "created_at": "2026-04-22T19:35:53.000Z",
+    "body": "The entire series in English was published yesterday on tappytoon.\n\n  \nIt's a coming of age story set in school.\n\n\n\nIf you like \"problematic student patrol\", this one has an identical premise (the 2 authors seem to be friends). This one is less violent and less dramatic.\n\n  \nThe translation seems to be OK, but my English is rather poor, so don't trust me there. lol",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "yunlin206",
+    "source": "keyword:zero trust identity",
+    "title": "\ud83d\udd25 Chanel Cerf Tote Deep Dive: All Sizes & Colors Compared \u2014 Which One\u2019s *Actually* Worth It?",
+    "url": "https://www.reddit.com/r/yunlin206/comments/1ssvsqh/chanel_cerf_tote_deep_dive_all_sizes_colors/",
+    "score": 1,
+    "created_at": "2026-04-22T19:34:34.000Z",
+    "body": "Hey r/Yunlin206 & fellow luxury lovers! \ud83d\udc4b\n\nLet\u2019s talk about the Chanel Cerf tote \u2014 the 26SS reissue sent this iconic workhorse straight back to the top of everyone\u2019s wishlist, right? But let\u2019s be real, dropping thousands on a tote isn\u2019t feasible for most of us, even vintage ones are getting crazy expensive.\n\nSo I did what any obsessed person would do: I hunted down \\*all\\* the top-tier quality versions I could find, in every size/color possible, to put them to the test. I even compared side-by-s",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "MasterManifestor",
+    "source": "keyword:zero trust identity",
+    "title": "360\u00b0 Lifestyle Change",
+    "url": "https://www.reddit.com/r/MasterManifestor/comments/1ssvo4n/360_lifestyle_change/",
+    "score": 4,
+    "created_at": "2026-04-22T19:29:53.000Z",
+    "body": "If you want to flip your entire life 360\u00b0 not a slow crawl, but a total, high-speed overwrite-you have to stop being soft. Most people fail because they try to \u201cimprove\u201d their current mess. That is a waste of time. You don\u2019t fix a sinking ship by painting the deck; you jump onto a yacht that is already sailing. To change everything from start to end, you have to execute a total internal coup. You have to fire your old self and install a new commander who doesn\u2019t negotiate with the current mess. ",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "vibecoding",
+    "source": "keyword:zero trust identity",
+    "title": "I built an AI that makes two future versions of you argue about your biggest life decision. Here's the stack \u2014 and yeah, I need likes by tomorrow to win this thing.",
+    "url": "https://www.reddit.com/r/vibecoding/comments/1ssvkkw/i_built_an_ai_that_makes_two_future_versions_of/",
+    "score": 1,
+    "created_at": "2026-04-22T19:26:14.000Z",
+    "body": "Diverge runs a five-round debate between two \"future selves\" \u2014 one arguing the safer path, one the bolder. It drags the tradeoffs into the open: regret, money, identity, what each path quietly costs.\n\nQuick context before the build notes \u2014 it just made the final 50 of AWS's 10,000 AIdeas Competition out of thousands of submissions from 115 countries. Community likes on the finalist article decide the winner, voting closes tomorrow at 4:59pm PT, and I'm in 2nd. Link's at the bottom. 20 seconds, o",
+    "num_comments": 2
+  },
+  {
+    "subreddit": "SelfDevDaily",
+    "source": "keyword:zero trust identity",
+    "title": "111+ days porn free: Finally broke a habit I\u2019ve had since I was 12!!",
+    "url": "https://www.reddit.com/r/SelfDevDaily/comments/1ssvf1v/111_days_porn_free_finally_broke_a_habit_ive_had/",
+    "score": 2,
+    "created_at": "2026-04-22T19:20:42.000Z",
+    "body": "Hey guys, so I\u2019ve been stuck in this porn trap basically since I was 12, yeah they got me at such young age, really evil industry. It\u2019s been so long that I didn\u2019t even realize how much it was draining my drive and affecting my mood. It just felt... normal.\n\n**Why I started on December 31st**\n\nI was at a cottage with my friends for New Year\u2019s Eve, so I decided to start one day early. Just clarification for those wondering lol\n\n**The Journey**\n\nThe first month was definitely the hardest. I knew my",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "anything",
+    "source": "keyword:zero trust identity",
+    "title": "How your human consciousness is formed and how to change your core personality if you want",
+    "url": "https://www.reddit.com/r/anything/comments/1ssvepa/how_your_human_consciousness_is_formed_and_how_to/",
+    "score": 1,
+    "created_at": "2026-04-22T19:20:21.000Z",
+    "body": "Coordinate Monism: A Structural Briefing\r\n\n\r\n\nWhat it is\r\n\n\r\n\nCoordinate Monism (CM) is a framework describing reality as a single continuous field of information, and describing human consciousness as a fractal locus \u2014 a relational position within that field that begins forming through biological stimulus binding, consolidates through acoustic-symbolic inscription between birth and roughly age three, runs as a recursive pattern of synchronization for approximately seventy-five human years, and ",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "EstatePlanning",
+    "source": "keyword:zero trust identity",
+    "title": "Too much savings?",
+    "url": "https://www.reddit.com/r/EstatePlanning/comments/1ssvec1/too_much_savings/",
+    "score": 0,
+    "created_at": "2026-04-22T19:19:59.000Z",
+    "body": "USA, multiple states - \n\nI became aware of a situation that was traditionally unexpected. A middle class thrifty saving couple lived comfortably but fairly modestly. They had 3 kids. Invested extremely well & husband was well employed & got a pension so they've hardly touched their savings except for helping 529 accounts & a few car purchases & such. Elderly now, one has passed on, the other is now declining. \n\nThe three offspring - all over the child rearing age. One has zero kids & won't likel",
+    "num_comments": 6
+  },
+  {
+    "subreddit": "MSP2DAY",
+    "source": "keyword:SailPoint Okta Entra",
+    "title": "Versterkte Cyberweerbaarheid: De Kracht van Commvault Identiteitsbeveiliging met Okta en CloudSEK",
+    "url": "https://www.reddit.com/r/MSP2DAY/comments/1srikzw/versterkte_cyberweerbaarheid_de_kracht_van/",
+    "score": 1,
+    "created_at": "2026-04-21T09:25:59.000Z",
+    "body": "\n\nIn het huidige digitale landschap, waar cyberdreigingen steeds geavanceerder worden, vormen identiteitsgebaseerde aanvallen een van de grootste risico's voor organisaties. Aanvallers richten zich niet langer primair op het doorbreken van netwerkperimeters, maar op het compromitteren van gebruikersidentiteiten om toegang te krijgen tot kritieke systemen en data. In deze context introduceert Commvault een aanzienlijke versterking van zijn platform door middel van strategische integraties met Okt",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "k12sysadmin",
+    "source": "keyword:SailPoint Okta Entra",
+    "title": "Help deciding SSO system",
+    "url": "https://www.reddit.com/r/k12sysadmin/comments/1srgtpa/help_deciding_sso_system/",
+    "score": 7,
+    "created_at": "2026-04-21T07:40:12.000Z",
+    "body": "Hello! I've been tasked with choosing an SSO system for this private school that isn't apart of any education trusts, so they are separate from any existing SSO platforms.\n\nI've been given the following options:  \n\\- Entra ID\n\n\\- Google Workspace\n\n\\- Okta\n\nWe are expected to have 200 students enrolled by 2027, and expected to have a minimum of 20 staff. Any help is appreciated, cheers!\n\nEdit: Forgot to mention that we plan on using MacBook Neos and iMacs.",
+    "num_comments": 13
+  },
+  {
+    "subreddit": "TrendNowOrg",
+    "source": "keyword:SailPoint Okta Entra",
+    "title": "AI Transformation in Practice: What Products and Services Are Actually Being Used in 2026",
+    "url": "https://www.reddit.com/r/TrendNowOrg/comments/1srbi04/ai_transformation_in_practice_what_products_and/",
+    "score": 1,
+    "created_at": "2026-04-21T02:59:26.000Z",
+    "body": "# Introduction\n\nWhen discussing AI Transformation (AX), the question of \"which products are being used\" turns out to be less straightforward than it sounds. Rather than a single killer app driving the shift, what typically emerges in practice is a **layered stack** \u2014 cloud infrastructure, productivity suites, business SaaS, and security tooling \u2014 all moving together.\n\nThis post surveys the product and service categories that are genuinely showing up in AX conversations as of April 2026, drawing ",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "entra",
+    "source": "keyword:SailPoint Okta Entra",
+    "title": "Multi-tenant Entra ID governance in multi-brand orgs \u2014 how do you enforce global controls?",
+    "url": "https://www.reddit.com/r/entra/comments/1sqiouz/multitenant_entra_id_governance_in_multibrand/",
+    "score": 2,
+    "created_at": "2026-04-20T07:49:33.000Z",
+    "body": "Hi all,\n\nI\u2019m looking for real-world approaches to **identity governance across multiple Entra ID tenants** in a multi-brand organization.\n\nIn a **single tenant**, Entra ID Governance (PIM, Access Reviews, Entitlement Management, etc.) works well.  \nBut in a **multi-tenant setup**, each tenant often operates independently, which leads to **fragmented governance**.\n\n**Example challenge:**  \nEach brand/tenant manages its own IAM processes, but centrally we want to enforce controls like:\n\n* No stand",
+    "num_comments": 4
+  },
+  {
+    "subreddit": "lovable",
+    "source": "keyword:SailPoint Okta Entra",
+    "title": "Shipped Update - April 17",
+    "url": "https://www.reddit.com/r/lovable/comments/1soby7y/shipped_update_april_17/",
+    "score": 15,
+    "created_at": "2026-04-17T20:04:01.000Z",
+    "body": "The latest ships from Lovable (since Tuesday):\n\n* **Lovable desktop app:** Use Lovable as a native desktop application. Connect local tools, manage multiple projects in tabs, and move faster with keyboard shortcuts. Lovable is available as a native desktop application. macOS is available now - [https://lovable.dev/download](https://lovable.dev/download); Windows support is coming soon. You get everything in the web app plus local MCP server support, multi-project tabs, and keyboard shortcuts. \n*",
+    "num_comments": 3
+  },
+  {
+    "subreddit": "ITChannelPro",
+    "source": "keyword:SailPoint Okta Entra",
+    "title": "Identity Resilience: De Sleutel tot Financi\u00eble Stabiliteit in de Cloud",
+    "url": "https://www.reddit.com/r/ITChannelPro/comments/1sn1llu/identity_resilience_de_sleutel_tot_financi%C3%ABle/",
+    "score": 1,
+    "created_at": "2026-04-16T12:07:45.000Z",
+    "body": "\n\nIn het huidige digitale landschap is **Identity Resilience** uitgegroeid tot een fundamentele pijler van zowel cybersecurity als financieel management. Het concept omvat de capaciteit van een organisatie om identiteitsgerelateerde cyberaanvallen te weerstaan, te detecteren en ervan te herstellen. Systemen zoals Microsoft Active Directory (AD), Entra ID en Okta vormen het zenuwstelsel van de moderne onderneming; ze beheren de toegang tot alle kritieke applicaties en data. Een succesvolle aanval",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "DutchITChannel",
+    "source": "keyword:SailPoint Okta Entra",
+    "title": "Identity Resilience: De Sleutel tot Financi\u00eble Stabiliteit in de Cloud",
+    "url": "https://www.reddit.com/r/DutchITChannel/comments/1sn1lln/identity_resilience_de_sleutel_tot_financi%C3%ABle/",
+    "score": 1,
+    "created_at": "2026-04-16T12:07:45.000Z",
+    "body": "\n\nIn het huidige digitale landschap is **Identity Resilience** uitgegroeid tot een fundamentele pijler van zowel cybersecurity als financieel management. Het concept omvat de capaciteit van een organisatie om identiteitsgerelateerde cyberaanvallen te weerstaan, te detecteren en ervan te herstellen. Systemen zoals Microsoft Active Directory (AD), Entra ID en Okta vormen het zenuwstelsel van de moderne onderneming; ze beheren de toegang tot alle kritieke applicaties en data. Een succesvolle aanval",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "ITChannelPro",
+    "source": "keyword:SailPoint Okta Entra",
+    "title": "Identity Resilience: De Sleutel tot Financi\u00eble Stabiliteit in de Cloud",
+    "url": "https://www.reddit.com/r/ITChannelPro/comments/1sn1lle/identity_resilience_de_sleutel_tot_financi%C3%ABle/",
+    "score": 1,
+    "created_at": "2026-04-16T12:07:45.000Z",
+    "body": "\n\nIn het huidige digitale landschap is **Identity Resilience** uitgegroeid tot een fundamentele pijler van zowel cybersecurity als financieel management. Het concept omvat de capaciteit van een organisatie om identiteitsgerelateerde cyberaanvallen te weerstaan, te detecteren en ervan te herstellen. Systemen zoals Microsoft Active Directory (AD), Entra ID en Okta vormen het zenuwstelsel van de moderne onderneming; ze beheren de toegang tot alle kritieke applicaties en data. Een succesvolle aanval",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "MSP2DAY",
+    "source": "keyword:SailPoint Okta Entra",
+    "title": "Identity Resilience: De Sleutel tot Financi\u00eble Stabiliteit in de Cloud",
+    "url": "https://www.reddit.com/r/MSP2DAY/comments/1sn1llb/identity_resilience_de_sleutel_tot_financi%C3%ABle/",
+    "score": 1,
+    "created_at": "2026-04-16T12:07:44.000Z",
+    "body": "\n\nIn het huidige digitale landschap is **Identity Resilience** uitgegroeid tot een fundamentele pijler van zowel cybersecurity als financieel management. Het concept omvat de capaciteit van een organisatie om identiteitsgerelateerde cyberaanvallen te weerstaan, te detecteren en ervan te herstellen. Systemen zoals Microsoft Active Directory (AD), Entra ID en Okta vormen het zenuwstelsel van de moderne onderneming; ze beheren de toegang tot alle kritieke applicaties en data. Een succesvolle aanval",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "AZURE",
+    "source": "keyword:SailPoint Okta Entra",
+    "title": "International employees changing SIM cards is somehow our #1 helpdesk ticket category now",
+    "url": "https://www.reddit.com/r/AZURE/comments/1smvx00/international_employees_changing_sim_cards_is/",
+    "score": 16,
+    "created_at": "2026-04-16T06:52:56.000Z",
+    "body": "We're a \\~300 person company, offices in US, Germany, and two in SE Asia. SMS MFA has been slowly turning into a full-time job for me.\n\nThe pattern is always the same. Someone relocates or takes a long assignment abroad, gets a local SIM, doesn't tell IT, and then their Okta SMS factor just silently stops working. Or worse  they told HR but nobody thought to loop in IT. User submits a ticket 3 days into the trip when they finally notice they can't get into anything. Meanwhile their old number is",
+    "num_comments": 15
+  },
+  {
+    "subreddit": "SATtesthelp",
+    "source": "keyword:CyberArk ForgeRock",
+    "title": "Digital SAT Test Helper | Digital SAT Test help- Digital SAT Exam Help | Pay someone to take my Digital sat test | Pay someone to do my Digital SAT Exam | Online Exam Helper Test Taker for Help in SAT, ACT CAE, FRM, GED, NCLEX, NREMT, PRAXIS, PSAT, TEAS, USMLE Reddit | Praxis Exam Help Online Reddit",
+    "url": "https://www.reddit.com/r/SATtesthelp/comments/1ssmx7b/digital_sat_test_helper_digital_sat_test_help/",
+    "score": 1,
+    "created_at": "2026-04-22T14:20:06.000Z",
+    "body": "**If you're Struggling with your online exams, class, assignment/homework or any other task, Contact Us for Help:**\n\n**Website: hiraedu. com**\n\n**WhatsApp: +12136359834**\n\n**WhatsApp: +16124914941**\n\n**Call: +12136359834**\n\n**Call: +17273080530**\n\n\ud835\udc08 \ud835\udc07\ud835\udc04\ud835\udc0b\ud835\udc0f \ud835\udc16\ud835\udc08\ud835\udc13\ud835\udc07 \ud835\udc00\ud835\udc0b\ud835\udc0b \ud835\udc04\ud835\udc17\ud835\udc00\ud835\udc0c\ud835\udc12: Whether you take an Exam at school or at home (even if it's proctored), I can take it for you and get you a high grade! 100% success rates!\n\n\ud835\udc0c\ud835\udc18 \ud835\udc13\ud835\udc04\ud835\udc00\ud835\udc0c \ud835\udc00\ud835\udc0d\ud835\udc03 \ud835\udc08 \ud835\udc02\ud835\udc00\ud835\udc0d \ud835\udc07\ud835\udc00\ud835\udc0d\ud835\udc03\ud835\udc0b\ud835\udc04 \ud835\udc13\ud835\udc07\ud835\udc04 \ud835\udc05\ud835\udc0e\ud835\udc0b\ud835\udc0b\ud835\udc0e\ud835\udc16\ud835\udc08\ud835\udc0d\ud835\udc06 \ud835\udc00\ud835\udc02\ud835\udc00\ud835\udc03\ud835\udc04\ud835\udc0c\ud835\udc08\ud835\udc02 \ud835\udc13\ud835\udc00\ud835\udc12\ud835\udc0a\ud835\udc12 \ud835\udc05\ud835\udc0e\ud835\udc11 \ud835\udc18\ud835\udc0e\ud835\udc14:\n\nProctored Exams | Quizze",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "aleksclasshelp",
+    "source": "keyword:CyberArk ForgeRock",
+    "title": "ALEKS Course Help - Class Help - Assignment Help - Homework Help - Test/Quiz Help - Basic Math PreAlgebra & Algebra PreCalculus Calculus 1 & 2 PreStatistics & Statistics Trigonometry Geometry Physics Florida Math - ALEKS Elementary Middle School High School Exam Help | ALEKS 360 Help @hiraedu Reddit",
+    "url": "https://www.reddit.com/r/aleksclasshelp/comments/1ssk4kk/aleks_course_help_class_help_assignment_help/",
+    "score": 1,
+    "created_at": "2026-04-22T12:32:06.000Z",
+    "body": "**If you're Struggling with your online exams, class, assignment/homework or any other task, Contact Us for Help:**\n\n**Website: hiraedu. com**\n\n**WhatsApp: +12136359834**\n\n**WhatsApp: +16124914941**\n\n**Call: +12136359834**\n\n**Call: +17273080530**\n\n\ud835\udc08 \ud835\udc07\ud835\udc04\ud835\udc0b\ud835\udc0f \ud835\udc16\ud835\udc08\ud835\udc13\ud835\udc07 \ud835\udc00\ud835\udc0b\ud835\udc0b \ud835\udc04\ud835\udc17\ud835\udc00\ud835\udc0c\ud835\udc12: Whether you take an Exam at school or at home (even if it's proctored), I can take it for you and get you a high grade! 100% success rates!\n\n\ud835\udc0c\ud835\udc18 \ud835\udc13\ud835\udc04\ud835\udc00\ud835\udc0c \ud835\udc00\ud835\udc0d\ud835\udc03 \ud835\udc08 \ud835\udc02\ud835\udc00\ud835\udc0d \ud835\udc07\ud835\udc00\ud835\udc0d\ud835\udc03\ud835\udc0b\ud835\udc04 \ud835\udc13\ud835\udc07\ud835\udc04 \ud835\udc05\ud835\udc0e\ud835\udc0b\ud835\udc0b\ud835\udc0e\ud835\udc16\ud835\udc08\ud835\udc0d\ud835\udc06 \ud835\udc00\ud835\udc02\ud835\udc00\ud835\udc03\ud835\udc04\ud835\udc0c\ud835\udc08\ud835\udc02 \ud835\udc13\ud835\udc00\ud835\udc12\ud835\udc0a\ud835\udc12 \ud835\udc05\ud835\udc0e\ud835\udc11 \ud835\udc18\ud835\udc0e\ud835\udc14:\n\nProctored Exams | Quizze",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "CheatProctors",
+    "source": "keyword:CyberArk ForgeRock",
+    "title": "[Hire Me] I bypass all PROCTORED EXAM HELP BYPASS FOR: PROCTORU | EXAMPLIFY | EXAMSOFT | LOCKDOWN BROWSER RESPONDUS | TEAS | NLN | HESI A2 | ATI | LSAT | EXAM SOFT | EXAMITY | PEARSON VUE ONVUE | PROCTORIO | PROCTORTRACK | CLEP | ACCUPLACER | PROPROCTOR | PROCTOR U VERIFIED Bypassing",
+    "url": "https://www.reddit.com/r/CheatProctors/comments/1ssjaw3/hire_me_i_bypass_all_proctored_exam_help_bypass/",
+    "score": 1,
+    "created_at": "2026-04-22T11:56:06.000Z",
+    "body": "**For all your exam help needs:**\n\n* **Website:** examheroes . cc\n* **Discord & Telegram:** @ ExamHeroes\n* **WhatsApp:** \\+16462889592\n\n  \n\ud835\udc08 \ud835\udc07\ud835\udc04\ud835\udc0b\ud835\udc0f \ud835\udc16\ud835\udc08\ud835\udc13\ud835\udc07 \ud835\udc00\ud835\udc0b\ud835\udc0b \ud835\udc04\ud835\udc17\ud835\udc00\ud835\udc0c\ud835\udc12: Whether you take an Exam at school or at home (even if it's proctored), I can take it for you and get you a high grade! 100% success rates!\n\n\ud835\udc0c\ud835\udc18 \ud835\udc13\ud835\udc04\ud835\udc00\ud835\udc0c \ud835\udc00\ud835\udc0d\ud835\udc03 \ud835\udc08 \ud835\udc02\ud835\udc00\ud835\udc0d \ud835\udc07\ud835\udc00\ud835\udc0d\ud835\udc03\ud835\udc0b\ud835\udc04 \ud835\udc13\ud835\udc07\ud835\udc04 \ud835\udc05\ud835\udc0e\ud835\udc0b\ud835\udc0b\ud835\udc0e\ud835\udc16\ud835\udc08\ud835\udc0d\ud835\udc06 \ud835\udc00\ud835\udc02\ud835\udc00\ud835\udc03\ud835\udc04\ud835\udc0c\ud835\udc08\ud835\udc02 \ud835\udc13\ud835\udc00\ud835\udc12\ud835\udc0a\ud835\udc12 \ud835\udc05\ud835\udc0e\ud835\udc11 \ud835\udc18\ud835\udc0e\ud835\udc14:\n\nProctored Exams | Quizzes | Tests | We help with ALL Proctored tests: Examplify, Proctorio, Lockdown Browser, Proctor U, Pearson VUE,",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "eductionalpartner",
+    "source": "keyword:CyberArk ForgeRock",
+    "title": "Take My Calculus Exam Reddit | Take My Chemistry Exam Reddit | Physics Test Taker Reddit | Reddit Do My Homework for Me | Reddit Homework for Money | Reddit Paid Homework - Math, English, Science, Business, Humanities, Social Sciences Computer Programming Course Class Assignment Help @Hiraedu Reddit",
+    "url": "https://www.reddit.com/r/eductionalpartner/comments/1ssdp07/take_my_calculus_exam_reddit_take_my_chemistry/",
+    "score": 1,
+    "created_at": "2026-04-22T06:48:04.000Z",
+    "body": "https://reddit.com/link/1ssdp07/video/jbxd4kv6tvbg1/player\n\n**If you're Struggling with your online exams, class, assignment/homework or any other task, Contact Us for Help:**\n\n**Website: hiraedu. com**\n\n**WhatsApp: +12136359834**\n\n**WhatsApp: +16124914941**\n\n**Call: +12136359834**\n\n**Call: +17273080530**\n\n\ud835\udc08 \ud835\udc07\ud835\udc04\ud835\udc0b\ud835\udc0f \ud835\udc16\ud835\udc08\ud835\udc13\ud835\udc07 \ud835\udc00\ud835\udc0b\ud835\udc0b \ud835\udc04\ud835\udc17\ud835\udc00\ud835\udc0c\ud835\udc12: Whether you take an Exam at school or at home (even if it's proctored), I can take it for you and get you a high grade! 100% success rates!\n\n\ud835\udc0c\ud835\udc18 \ud835\udc13\ud835\udc04\ud835\udc00\ud835\udc0c \ud835\udc00\ud835\udc0d\ud835\udc03 \ud835\udc08 \ud835\udc02\ud835\udc00\ud835\udc0d \ud835\udc07\ud835\udc00\ud835\udc0d\ud835\udc03\ud835\udc0b\ud835\udc04 \ud835\udc13\ud835\udc07\ud835\udc04",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "CheatProctors",
+    "source": "keyword:CyberArk ForgeRock",
+    "title": "[Hire Me] I bypass all PROCTORED EXAM HELP BYPASS FOR: PROCTORU | EXAMPLIFY | EXAMSOFT | LOCKDOWN BROWSER RESPONDUS | TEAS | NLN | HESI A2 | ATI | LSAT | EXAM SOFT | EXAMITY | PEARSON VUE ONVUE | PROCTORIO | PROCTORTRACK | CLEP | ACCUPLACER | PROPROCTOR | PROCTOR U VERIFIED Bypassing",
+    "url": "https://www.reddit.com/r/CheatProctors/comments/1ssagdn/hire_me_i_bypass_all_proctored_exam_help_bypass/",
+    "score": 1,
+    "created_at": "2026-04-22T03:56:04.000Z",
+    "body": "**For all your exam help needs:**\n\n* **Website:** examheroes . cc\n* **Discord & Telegram:** @ ExamHeroes\n* **WhatsApp:** \\+16462889592\n\n  \n\ud835\udc08 \ud835\udc07\ud835\udc04\ud835\udc0b\ud835\udc0f \ud835\udc16\ud835\udc08\ud835\udc13\ud835\udc07 \ud835\udc00\ud835\udc0b\ud835\udc0b \ud835\udc04\ud835\udc17\ud835\udc00\ud835\udc0c\ud835\udc12: Whether you take an Exam at school or at home (even if it's proctored), I can take it for you and get you a high grade! 100% success rates!\n\n\ud835\udc0c\ud835\udc18 \ud835\udc13\ud835\udc04\ud835\udc00\ud835\udc0c \ud835\udc00\ud835\udc0d\ud835\udc03 \ud835\udc08 \ud835\udc02\ud835\udc00\ud835\udc0d \ud835\udc07\ud835\udc00\ud835\udc0d\ud835\udc03\ud835\udc0b\ud835\udc04 \ud835\udc13\ud835\udc07\ud835\udc04 \ud835\udc05\ud835\udc0e\ud835\udc0b\ud835\udc0b\ud835\udc0e\ud835\udc16\ud835\udc08\ud835\udc0d\ud835\udc06 \ud835\udc00\ud835\udc02\ud835\udc00\ud835\udc03\ud835\udc04\ud835\udc0c\ud835\udc08\ud835\udc02 \ud835\udc13\ud835\udc00\ud835\udc12\ud835\udc0a\ud835\udc12 \ud835\udc05\ud835\udc0e\ud835\udc11 \ud835\udc18\ud835\udc0e\ud835\udc14:\n\nProctored Exams | Quizzes | Tests | We help with ALL Proctored tests: Examplify, Proctorio, Lockdown Browser, Proctor U, Pearson VUE,",
+    "num_comments": 0
+  },
+  {
+    "subreddit": "CheatProctors",
+    "source": "keyword:CyberArk ForgeRock",
+    "title": "[Hire Me] I bypass all PROCTORED EXAM HELP BYPASS FOR: PROCTORU | EXAMPLIFY | EXAMSOFT | LOCKDOWN BROWSER RESPONDUS | TEAS | NLN | HESI A2 | ATI | LSAT | EXAM SOFT | EXAMITY | PEARSON VUE ONVUE | PROCTORIO | PROCTORTRACK | CLEP | ACCUPLACER | PROPROCTOR | PROCTOR U VERIFIED Bypassing",
+    "url": "https://www.reddit.com/r/CheatProctors/comments/1srytge/hire_me_i_bypass_all_proctored_exam_help_bypass/",
+    "score": 1,
+    "created_at": "2026-04-21T19:56:06.000Z",
+    "body": "**For all your exam help needs:**\n\n* **Website:** examheroes . cc\n* **Discord & Telegram:** @ ExamHeroes\n* **WhatsApp:** \\+16462889592\n\n  \n\ud835\udc08 \ud835\udc07\ud835\udc04\ud835\udc0b\ud835\udc0f \ud835\udc16\ud835\udc08\ud835\udc13\ud835\udc07 \ud835\udc00\ud835\udc0b\ud835\udc0b \ud835\udc04\ud835\udc17\ud835\udc00\ud835\udc0c\ud835\udc12: Whether you take an Exam at school or at home (even if it's proctored), I can take it for you and get you a high grade! 100% success rates!\n\n\ud835\udc0c\ud835\udc18 \ud835\udc13\ud835\udc04\ud835\udc00\ud835\udc0c \ud835\udc00\ud835\udc0d\ud835\udc03 \ud835\udc08 \ud835\udc02\ud835\udc00\ud835\udc0d \ud835\udc07\ud835\udc00\ud835\udc0d\ud835\udc03\ud835\udc0b\ud835\udc04 \ud835\udc13\ud835\udc07\ud835\udc04 \ud835\udc05\ud835\udc0e\ud835\udc0b\ud835\udc0b\ud835\udc0e\ud835\udc16\ud835\udc08\ud835\udc0d\ud835\udc06 \ud835\udc00\ud835\udc02\ud835\udc00\ud835\udc03\ud835\udc04\ud835\udc0c\ud835\udc08\ud835\udc02 \ud835\udc13\ud835\udc00\ud835\udc12\ud835\udc0a\ud835\udc12 \ud835\udc05\ud835\udc0e\ud835\udc11 \ud835\udc18\ud835\udc0e\ud835\udc14:\n\nProctored Exams | Quizzes | Tests | We help with ALL Proctored tests: Examplify, Proctorio, Lockdown Browser, Proctor U, Pearson VUE,",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "SATtesthelp",
+    "source": "keyword:CyberArk ForgeRock",
+    "title": "PSAT Exam Help, PSAT Test Help, PSAT Exam Helper, PSAT Test Taker, Take my PSAT Exam online, do my PSAT Test online, Pay someone to do my PSAT Exam, Pay someone to Take my PSAT Test, College Board Exam bypass, How to Cheat on PSAT Exam, College Board Exam Cheating Hack, All Proctor Bypass Reddit!!",
+    "url": "https://www.reddit.com/r/SATtesthelp/comments/1sroym0/psat_exam_help_psat_test_help_psat_exam_helper/",
+    "score": 2,
+    "created_at": "2026-04-21T14:16:07.000Z",
+    "body": "**If you're Struggling with your online exams, class, assignment/homework or any other task, Contact Us for Help:**\n\n**Website: hiraedu. com**\n\n**WhatsApp: +12136359834**\n\n**WhatsApp: +16124914941**\n\n**Call: +12136359834**\n\n**Call: +17273080530**\n\n\ud835\udc08 \ud835\udc07\ud835\udc04\ud835\udc0b\ud835\udc0f \ud835\udc16\ud835\udc08\ud835\udc13\ud835\udc07 \ud835\udc00\ud835\udc0b\ud835\udc0b \ud835\udc04\ud835\udc17\ud835\udc00\ud835\udc0c\ud835\udc12: Whether you take an Exam at school or at home (even if it's proctored), I can take it for you and get you a high grade! 100% success rates!\n\n\ud835\udc0c\ud835\udc18 \ud835\udc13\ud835\udc04\ud835\udc00\ud835\udc0c \ud835\udc00\ud835\udc0d\ud835\udc03 \ud835\udc08 \ud835\udc02\ud835\udc00\ud835\udc0d \ud835\udc07\ud835\udc00\ud835\udc0d\ud835\udc03\ud835\udc0b\ud835\udc04 \ud835\udc13\ud835\udc07\ud835\udc04 \ud835\udc05\ud835\udc0e\ud835\udc0b\ud835\udc0b\ud835\udc0e\ud835\udc16\ud835\udc08\ud835\udc0d\ud835\udc06 \ud835\udc00\ud835\udc02\ud835\udc00\ud835\udc03\ud835\udc04\ud835\udc0c\ud835\udc08\ud835\udc02 \ud835\udc13\ud835\udc00\ud835\udc12\ud835\udc0a\ud835\udc12 \ud835\udc05\ud835\udc0e\ud835\udc11 \ud835\udc18\ud835\udc0e\ud835\udc14:\n\nProctored Exams | Quizze",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "HomeworkHelpers1",
+    "source": "keyword:CyberArk ForgeRock",
+    "title": "Med & Nursing Assignments Giving You a Headache? Let\u2019s Fix That!",
+    "url": "https://www.reddit.com/r/HomeworkHelpers1/comments/1srn5a0/med_nursing_assignments_giving_you_a_headache/",
+    "score": 2,
+    "created_at": "2026-04-21T13:07:16.000Z",
+    "body": "I\u2019m a seasoned tutor with over 6 years of experience, offering specialized help for medical and nursing students in the following areas:\n\nAnatomy & Physiology\n\nBiochemistry\n\nMicrobiology\n\nPharmacology & Therapeutics\n\nNursing Theory & Practice\n\nPathology\n\nImmunology\n\nHematology\n\nOrthopedics and Surgery\n\nObstetrics and Gynecology\n\nPsychiatry\n\nInternal Medicine\n\nPediatrics\n\nResearch\n\nHealth Assessment\n\nMedical Terminology\n\nNursing Care Plans\n\nClinical Reasoning & Critical Thinking\n\nEvidence-Based P",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "aleksclasshelp",
+    "source": "keyword:CyberArk ForgeRock",
+    "title": "straighterline Exam Help | straighterline Assignment Help | straighterline Homework Help | straighterline Course Help | straighterline Class Help | straighterline Quiz/Test Help | Get Business Education English Health Science Humanities IT & Training Languages Math Science Social Science Help Reddit",
+    "url": "https://www.reddit.com/r/aleksclasshelp/comments/1srmm5m/straighterline_exam_help_straighterline/",
+    "score": 3,
+    "created_at": "2026-04-21T12:46:05.000Z",
+    "body": "**If you're Struggling with your online exams, class, assignment/homework or any other task, Contact Us for Help:**\n\n**Website: hiraedu. com**\n\n**WhatsApp: +12136359834**\n\n**WhatsApp: +16124914941**\n\n**Call: +12136359834**\n\n**Call: +17273080530**\n\n\ud835\udc08 \ud835\udc07\ud835\udc04\ud835\udc0b\ud835\udc0f \ud835\udc16\ud835\udc08\ud835\udc13\ud835\udc07 \ud835\udc00\ud835\udc0b\ud835\udc0b \ud835\udc04\ud835\udc17\ud835\udc00\ud835\udc0c\ud835\udc12: Whether you take an Exam at school or at home (even if it's proctored), I can take it for you and get you a high grade! 100% success rates!\n\n\ud835\udc0c\ud835\udc18 \ud835\udc13\ud835\udc04\ud835\udc00\ud835\udc0c \ud835\udc00\ud835\udc0d\ud835\udc03 \ud835\udc08 \ud835\udc02\ud835\udc00\ud835\udc0d \ud835\udc07\ud835\udc00\ud835\udc0d\ud835\udc03\ud835\udc0b\ud835\udc04 \ud835\udc13\ud835\udc07\ud835\udc04 \ud835\udc05\ud835\udc0e\ud835\udc0b\ud835\udc0b\ud835\udc0e\ud835\udc16\ud835\udc08\ud835\udc0d\ud835\udc06 \ud835\udc00\ud835\udc02\ud835\udc00\ud835\udc03\ud835\udc04\ud835\udc0c\ud835\udc08\ud835\udc02 \ud835\udc13\ud835\udc00\ud835\udc12\ud835\udc0a\ud835\udc12 \ud835\udc05\ud835\udc0e\ud835\udc11 \ud835\udc18\ud835\udc0e\ud835\udc14:\n\nProctored Exams | Quizze",
+    "num_comments": 1
+  },
+  {
+    "subreddit": "CheatProctors",
+    "source": "keyword:CyberArk ForgeRock",
+    "title": "[Hire Me] I bypass all PROCTORED EXAM HELP BYPASS FOR: PROCTORU | EXAMPLIFY | EXAMSOFT | LOCKDOWN BROWSER RESPONDUS | TEAS | NLN | HESI A2 | ATI | LSAT | EXAM SOFT | EXAMITY | PEARSON VUE ONVUE | PROCTORIO | PROCTORTRACK | CLEP | ACCUPLACER | PROPROCTOR | PROCTOR U VERIFIED Bypassing",
+    "url": "https://www.reddit.com/r/CheatProctors/comments/1srlgqq/hire_me_i_bypass_all_proctored_exam_help_bypass/",
+    "score": 1,
+    "created_at": "2026-04-21T11:56:06.000Z",
+    "body": "**For all your exam help needs:**\n\n* **Website:** examheroes . cc\n* **Discord & Telegram:** @ ExamHeroes\n* **WhatsApp:** \\+16462889592\n\n  \n\ud835\udc08 \ud835\udc07\ud835\udc04\ud835\udc0b\ud835\udc0f \ud835\udc16\ud835\udc08\ud835\udc13\ud835\udc07 \ud835\udc00\ud835\udc0b\ud835\udc0b \ud835\udc04\ud835\udc17\ud835\udc00\ud835\udc0c\ud835\udc12: Whether you take an Exam at school or at home (even if it's proctored), I can take it for you and get you a high grade! 100% success rates!\n\n\ud835\udc0c\ud835\udc18 \ud835\udc13\ud835\udc04\ud835\udc00\ud835\udc0c \ud835\udc00\ud835\udc0d\ud835\udc03 \ud835\udc08 \ud835\udc02\ud835\udc00\ud835\udc0d \ud835\udc07\ud835\udc00\ud835\udc0d\ud835\udc03\ud835\udc0b\ud835\udc04 \ud835\udc13\ud835\udc07\ud835\udc04 \ud835\udc05\ud835\udc0e\ud835\udc0b\ud835\udc0b\ud835\udc0e\ud835\udc16\ud835\udc08\ud835\udc0d\ud835\udc06 \ud835\udc00\ud835\udc02\ud835\udc00\ud835\udc03\ud835\udc04\ud835\udc0c\ud835\udc08\ud835\udc02 \ud835\udc13\ud835\udc00\ud835\udc12\ud835\udc0a\ud835\udc12 \ud835\udc05\ud835\udc0e\ud835\udc11 \ud835\udc18\ud835\udc0e\ud835\udc14:\n\nProctored Exams | Quizzes | Tests | We help with ALL Proctored tests: Examplify, Proctorio, Lockdown Browser, Proctor U, Pearson VUE,",
+    "num_comments": 0
+  }
+]
